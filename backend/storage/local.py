@@ -106,7 +106,8 @@ class LocalStorageProvider(StorageProvider):
 
         os.makedirs(target_path.parent, exist_ok=True)
         import uuid
-        temp_path = target_path.with_suffix(f".tmp.{os.getpid()}.{uuid.uuid4().hex}")
+        # Shorten temp suffix to prevent Windows MAX_PATH (260) exceptions
+        temp_path = target_path.with_suffix(f".tmp.{os.getpid()}.{uuid.uuid4().hex[:6]}")
         
         sha256_hash = hashlib.sha256()
         md5_hash = hashlib.md5()
@@ -347,7 +348,8 @@ class LocalStorageProvider(StorageProvider):
             raise StorageError(f"Multipart upload {transfer_id} not found")
             
         target_path = self._get_absolute_path(storage_key)
-        temp_path = target_path.with_suffix(f".tmp.{os.getpid()}.{transfer_id}")
+        # Shorten temp suffix to prevent Windows MAX_PATH (260) exceptions
+        temp_path = target_path.with_suffix(f".tmp.{os.getpid()}.{transfer_id[:6]}")
         
         # Sort parts by PartNumber
         parts.sort(key=lambda x: x['PartNumber'])

@@ -30,7 +30,8 @@ from app.api.routes import (
     intelligence,
     exports,
     governance,
-    compliance
+    compliance,
+    filesystem_forensics
 )
 from app.core.config import settings
 from app.core.logger import logger
@@ -93,7 +94,7 @@ app.include_router(intelligence.router, prefix="/api/intelligence", tags=["intel
 app.include_router(exports.router, prefix="/api", tags=["exports"])
 app.include_router(governance.router, prefix="/api/cases", tags=["governance"])
 app.include_router(compliance.router, prefix="/api/compliance", tags=["compliance"])
-
+app.include_router(filesystem_forensics.router, prefix="/api/filesystem-forensics", tags=["filesystem_forensics"])
 @app.get("/health")
 def health_check(db: Session = Depends(get_db)):
     health_status = {
