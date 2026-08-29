@@ -1,0 +1,29 @@
+﻿{
+  "mcpServers": {
+    "stitch-ai": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@stitch-ai/mcp-server"
+      ],
+      "env": {
+        "STITCH_API_KEY": "YOUR_STITCH_API_KEY_HERE"
+      }
+    },
+    "puppeteer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-puppeteer"
+      ]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "."
+      ]
+    }
+  }
+}

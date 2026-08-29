@@ -1,14 +1,49 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  background-color: #0f172a;
-  color: #f8fafc;
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian-900: #0a0a0e;
+  --color-obsidian-800: #121218;
+  --color-obsidian-700: #1c1c24;
+  
+  --color-cyber-cyan: #00F0FF;
+  --color-cyber-emerald: #00FF66;
+  
+  --color-cyber-crimson: #FF2A2A;
+  --color-cyber-amber: #FFB300;
+
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-obsidian-900 text-white font-sans antialiased overflow-hidden selection:bg-cyber-cyan/30;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-obsidian-800/40 backdrop-blur-md border border-white/5 shadow-2xl;
+  }
+  
+  /* Stance-specific glowing borders */
+  .border-glow-recovery {
+    box-shadow: 0 0 15px rgba(0, 240, 255, 0.15), inset 0 0 10px rgba(0, 240, 255, 0.1);
+    border-color: rgba(0, 240, 255, 0.3);
+  }
+  
+  .border-glow-sanitization {
+    box-shadow: 0 0 15px rgba(255, 42, 42, 0.15), inset 0 0 10px rgba(255, 42, 42, 0.1);
+    border-color: rgba(255, 42, 42, 0.3);
+  }
+
+  .text-glow-cyan {
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+  }
+  
+  .text-glow-crimson {
+    text-shadow: 0 0 10px rgba(255, 42, 42, 0.5);
+  }
 }
