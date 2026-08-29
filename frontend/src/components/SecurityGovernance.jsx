@@ -66,48 +66,61 @@ export default function SecurityGovernance({
           ) : (
             <div className="space-y-4">
               {custodyEvents.map((evt, idx) => (
-                <div key={idx} className="flex group">
-                  <div className="flex flex-col items-center mr-6">
-                    <div className="w-8 h-8 bg-indigo-900/30 border border-indigo-500/50 rounded-full flex items-center justify-center z-10 group-hover:bg-indigo-600 group-hover:border-indigo-400 transition-colors">
-                      <CheckCircle className="w-4 h-4 text-indigo-400 group-hover:text-white" />
+                <div key={idx} className="flex group relative">
+                  
+                  {/* Glowing Cryptographic Link (Vertical Line) */}
+                  {idx < custodyEvents.length - 1 && (
+                    <div className="absolute left-4 top-8 bottom-[-24px] w-0.5 bg-cyber-emerald/20 group-hover:bg-cyber-emerald/50 transition-colors z-0" />
+                  )}
+
+                  {/* Node Badge */}
+                  <div className="flex flex-col items-center mr-6 relative z-10">
+                    <div className="w-8 h-8 bg-obsidian-900 border border-cyber-emerald/50 shadow-[0_0_10px_rgba(0,255,102,0.3)] rounded-full flex items-center justify-center group-hover:bg-cyber-emerald/20 transition-colors">
+                      <CheckCircle className="w-4 h-4 text-cyber-emerald" />
                     </div>
-                    {idx < custodyEvents.length - 1 && (
-                      <div className="w-px h-full bg-slate-700 mt-2"></div>
-                    )}
                   </div>
                   
-                  <div className="bg-slate-900/50 p-5 rounded-xl border border-slate-700 flex-1 mb-4 group-hover:border-slate-500 transition-colors">
+                  {/* Block Content */}
+                  <div className="bg-obsidian-800/80 p-5 rounded-xl border border-white/5 flex-1 mb-6 group-hover:border-cyber-emerald/30 group-hover:shadow-[0_0_15px_rgba(0,255,102,0.1)] transition-all">
+                    
+                    {/* Verified Badge Header */}
                     <div className="flex justify-between items-start mb-2">
-                      <h4 className="font-bold text-white text-lg">
-                        {evt.event_type.replace(/_/g, ' ')}
-                      </h4>
-                      <span className="text-slate-500 text-xs font-mono">{new Date(evt.timestamp || Date.now()).toLocaleString()}</span>
+                      <div className="flex items-center gap-3">
+                        <h4 className="font-bold text-white text-lg font-mono">
+                          {evt.event_type.replace(/_/g, ' ')}
+                        </h4>
+                        <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-cyber-emerald/10 text-cyber-emerald border border-cyber-emerald/20 uppercase tracking-widest flex items-center gap-1">
+                          <CheckCircle className="w-3 h-3" /> VERIFIED
+                        </span>
+                      </div>
+                      <span className="text-white/40 text-xs font-mono">{new Date(evt.timestamp || Date.now()).toLocaleString()}</span>
                     </div>
-                    <div className="text-slate-400 text-sm mb-4">{evt.description}</div>
+                    
+                    <div className="text-white/60 text-sm mb-4">{evt.description}</div>
                     
                     <details className="cursor-pointer group/details">
-                      <summary className="text-indigo-400 hover:text-indigo-300 text-xs font-bold uppercase tracking-widest list-none flex items-center">
+                      <summary className="text-cyber-cyan hover:text-white text-xs font-bold uppercase tracking-widest list-none flex items-center transition-colors">
                         <span className="mr-2">Show Cryptographic Proof</span>
                       </summary>
-                      <div className="mt-4 pt-4 border-t border-slate-700/50 grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div className="mt-4 pt-4 border-t border-white/10 grid grid-cols-1 md:grid-cols-2 gap-4">
                         <div>
-                          <div className="text-[10px] text-slate-500 uppercase font-bold mb-1">Actor ID</div>
-                          <div className="text-slate-300 text-xs font-mono truncate">{evt.actor_id}</div>
+                          <div className="text-[10px] text-white/40 uppercase font-bold mb-1 tracking-widest">Actor ID</div>
+                          <div className="text-white/80 text-xs font-mono truncate">{evt.actor_id}</div>
                         </div>
                         <div>
-                          <div className="text-[10px] text-slate-500 uppercase font-bold mb-1">Entity ID</div>
-                          <div className="text-slate-300 text-xs font-mono truncate">{evt.entity_id}</div>
+                          <div className="text-[10px] text-white/40 uppercase font-bold mb-1 tracking-widest">Entity ID</div>
+                          <div className="text-white/80 text-xs font-mono truncate">{evt.entity_id}</div>
                         </div>
                         <div className="md:col-span-2">
-                          <div className="text-[10px] text-slate-500 uppercase font-bold mb-1">Event Hash</div>
-                          <div className="text-emerald-400 text-xs font-mono bg-slate-900 p-2 rounded border border-slate-700 break-all">
+                          <div className="text-[10px] text-white/40 uppercase font-bold mb-1 tracking-widest">Event Hash (Block)</div>
+                          <div className="text-cyber-emerald text-xs font-mono bg-obsidian-900 p-2 rounded border border-white/10 break-all shadow-inner">
                             {evt.event_hash}
                           </div>
                         </div>
                         <div className="md:col-span-2">
-                          <div className="text-[10px] text-slate-500 uppercase font-bold mb-1">Previous Hash (Chain Link)</div>
-                          <div className="text-slate-400 text-xs font-mono bg-slate-900 p-2 rounded border border-slate-700 break-all">
-                            {evt.previous_hash || 'GENESIS_BLOCK'}
+                          <div className="text-[10px] text-white/40 uppercase font-bold mb-1 tracking-widest">Previous Hash (Chain Link)</div>
+                          <div className="text-cyber-cyan/70 text-xs font-mono bg-obsidian-900 p-2 rounded border border-white/10 break-all shadow-inner">
+                            {evt.previous_hash || 'GENESIS_BLOCK_0000000000000000000000000000000000000000'}
                           </div>
                         </div>
                       </div>

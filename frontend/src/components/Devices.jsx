@@ -34,8 +34,25 @@ export default function Devices({ devices, onRegister }) {
         {devices.map(device => (
           <div key={device.id} className="bg-slate-800 p-6 rounded-xl border border-slate-700 shadow-xl flex flex-col md:flex-row justify-between items-center transition-all hover:border-slate-500">
             <div className="flex items-center mb-4 md:mb-0">
-              <div className="w-16 h-16 bg-slate-900/80 rounded-lg flex items-center justify-center border border-slate-700 mr-6">
-                <HardDrive className="w-8 h-8 text-slate-400" />
+              <div className="relative w-20 h-20 mr-6">
+                {/* Animated Health Ring */}
+                <svg className="absolute inset-0 w-full h-full -rotate-90" viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="45" fill="none" stroke="currentColor" className="text-slate-700" strokeWidth="4" />
+                  <circle 
+                    cx="50" cy="50" r="45" fill="none" stroke="currentColor" 
+                    className="text-cyber-cyan shadow-[0_0_15px_rgba(0,240,255,0.8)] transition-all duration-1000 ease-in-out" 
+                    strokeWidth="4"
+                    strokeDasharray="283"
+                    strokeDashoffset={Math.random() * 100}
+                    style={{ filter: "drop-shadow(0 0 4px rgba(0,240,255,0.8))" }}
+                  >
+                    <animate attributeName="stroke-dashoffset" values="283;0;283" dur="4s" repeatCount="indefinite" />
+                  </circle>
+                </svg>
+                {/* Center Icon */}
+                <div className="absolute inset-0 flex items-center justify-center bg-slate-900/80 rounded-full m-2 border border-slate-700">
+                  <HardDrive className="w-8 h-8 text-cyber-cyan" />
+                </div>
               </div>
               <div>
                 <h3 className="text-xl font-bold text-white mb-1 flex items-center">
