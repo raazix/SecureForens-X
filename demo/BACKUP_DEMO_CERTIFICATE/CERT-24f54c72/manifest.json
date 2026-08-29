@@ -1,0 +1,13 @@
+{
+  "certificate_id": "CERT-24f54c72",
+  "algorithm": "SHA-256",
+  "generated_at": "2026-08-28T17:52:29.292916Z",
+  "certificate_hash": "2339a69d2edce17c3cc48dcf17a2543e9e66c8ff312f63211585fd36ea518d97",
+  "evidence_hashes": [
+    "49836627559529fe0fe300953b93f9747b7c0666af9b63a7b9da8274bcc4d723"
+  ],
+  "recovered_file_hashes": [
+    "244249262c7083d2ac496e0a566d20af30c17b1d47dccdcf901a3b9eddf622cf"
+  ],
+  "audit_chain_last_hash": "9480bfefe24cfe8fbb13e4817b0bfe68e2f578fbe1f66bba0fa090df9e8cfd29"
+}

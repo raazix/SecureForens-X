@@ -1,0 +1,25 @@
+# SECUREFORENS-X — SIH FINAL RELEASE CHECKLIST
+
+- [x] Docker starts
+- [x] PostgreSQL starts
+- [x] Backend starts
+- [x] Frontend starts
+- [x] Health works
+- [x] Evidence works
+- [x] Integrity verification works
+- [x] Scanner works
+- [x] Reconstruction works
+- [x] Confidence works
+- [x] Provenance works
+- [x] Audit chain works
+- [x] Audit concurrency works
+- [x] Certificate works
+- [x] Offline verifier works
+- [x] Tamper demonstration works
+- [x] System disk protection works
+- [x] Sanitization demo works
+- [x] API bypass protection works
+- [x] E2E works
+- [x] Full test suite passes
+- [x] Backup demo works
+- [x] No secrets committed

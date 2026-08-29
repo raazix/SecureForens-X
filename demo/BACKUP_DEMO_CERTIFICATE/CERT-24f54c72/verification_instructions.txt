@@ -1,0 +1,8 @@
+SECUREFORENS-X OFFLINE VERIFICATION PACKAGE
+
+1. certificate.json contains the canonical metadata payload.
+2. manifest.json contains hashes that bind the package components together.
+3. audit_chain.json contains the full tamper-evident event log.
+
+To verify offline, run:
+python verify_certificate.py C:\Users\HP\OneDrive\Desktop\SIH\demo\certificates\CERT-24f54c72

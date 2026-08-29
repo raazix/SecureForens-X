@@ -1,0 +1,2651 @@
+{
+  "metadata": {
+    "algorithm": "SHA-256",
+    "audit_version": "V2",
+    "genesis_hash": "a2fc1bce05af3a690ec5c3c695edb8eb063c2fcac8ec5a2f8cbe5f830d08baf5",
+    "export_timestamp": "2026-08-28T17:52:29.300377",
+    "total_events": 171
+  },
+  "events": [
+    {
+      "sequence_number": 486,
+      "audit_id": "AUDIT-093510ab",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 7 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "f60b9ab5-5ef4-4605-bccf-246a272de225",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:05.778016+00:00",
+      "previous_hash": "a2fc1bce05af3a690ec5c3c695edb8eb063c2fcac8ec5a2f8cbe5f830d08baf5",
+      "current_hash": "02079c979fe4f9613323d796429dca6d51dbdfe86c9e0af3d57c950d5ed700d3"
+    },
+    {
+      "sequence_number": 487,
+      "audit_id": "AUDIT-006679ff",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\valid_evidence.txt",
+        "size": 20,
+        "sha256": "df134a35ba1d2515bc92c0c46d0097352c92cf1fb19229dd7c06920710875c5f"
+      },
+      "operator": "SYSTEM",
+      "case_id": "f60b9ab5-5ef4-4605-bccf-246a272de225",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:05.810187+00:00",
+      "previous_hash": "02079c979fe4f9613323d796429dca6d51dbdfe86c9e0af3d57c950d5ed700d3",
+      "current_hash": "d7de74035ac84344c9a39bd2023927f1666de4b72aeb026e774f69259211b446"
+    },
+    {
+      "sequence_number": 488,
+      "audit_id": "AUDIT-03b58db1",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 7 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "b789267f-f607-43b0-9a0b-0627d1b028b3",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:05.847348+00:00",
+      "previous_hash": "d7de74035ac84344c9a39bd2023927f1666de4b72aeb026e774f69259211b446",
+      "current_hash": "55af830004920c89b66e1ce08061657ab70010edab4824c063376bb9a40a0c0e"
+    },
+    {
+      "sequence_number": 489,
+      "audit_id": "AUDIT-e64143b1",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 7 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "24175da4-a7ed-47dd-9de6-79900bd2ca7a",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:05.921749+00:00",
+      "previous_hash": "55af830004920c89b66e1ce08061657ab70010edab4824c063376bb9a40a0c0e",
+      "current_hash": "4d34244847e1db017960c458d775d591d8c16e796066f61ed17512a03fbbdefd"
+    },
+    {
+      "sequence_number": 490,
+      "audit_id": "AUDIT-cd4c8a06",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 7 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "0dacf84e-eb37-4e41-a6d1-24ea765a382b",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:05.969412+00:00",
+      "previous_hash": "4d34244847e1db017960c458d775d591d8c16e796066f61ed17512a03fbbdefd",
+      "current_hash": "6c75769517ab910047669794899fdf2db4985045d0de4975554a0956805bbb2f"
+    },
+    {
+      "sequence_number": 491,
+      "audit_id": "AUDIT-4912f6be",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 7 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "68d03e2b-a1fe-43bd-bec1-edda32b6fa6d",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.020025+00:00",
+      "previous_hash": "6c75769517ab910047669794899fdf2db4985045d0de4975554a0956805bbb2f",
+      "current_hash": "8fccc0315d4874d7e09dec5dadf59811d76cc87ea10239291bff178f5f104e62"
+    },
+    {
+      "sequence_number": 492,
+      "audit_id": "AUDIT-b5ba5a1a",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\integrity_match.txt",
+        "size": 15,
+        "sha256": "92d22a12c63cd8b8ca3ef960c3a7bc0c4c40c38815dd92a23aca6871174778ad"
+      },
+      "operator": "SYSTEM",
+      "case_id": "68d03e2b-a1fe-43bd-bec1-edda32b6fa6d",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.058392+00:00",
+      "previous_hash": "8fccc0315d4874d7e09dec5dadf59811d76cc87ea10239291bff178f5f104e62",
+      "current_hash": "85c8b372b4a56f078ce4802fa001323909454529b8494b869f0d62575dd7d230"
+    },
+    {
+      "sequence_number": 493,
+      "audit_id": "AUDIT-a11c2084",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_VERIFIED",
+      "event_data": {
+        "observed_sha256": "92d22a12c63cd8b8ca3ef960c3a7bc0c4c40c38815dd92a23aca6871174778ad"
+      },
+      "operator": "SYSTEM",
+      "case_id": "68d03e2b-a1fe-43bd-bec1-edda32b6fa6d",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.090952+00:00",
+      "previous_hash": "85c8b372b4a56f078ce4802fa001323909454529b8494b869f0d62575dd7d230",
+      "current_hash": "019b9feefc7ecb4590bbab2852233d2f5687130ca14e5703a3be4ab5c5ce6781"
+    },
+    {
+      "sequence_number": 494,
+      "audit_id": "AUDIT-cb230ddf",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 7 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "8a8b19c4-a947-4288-9330-63990eb3d2db",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.124702+00:00",
+      "previous_hash": "019b9feefc7ecb4590bbab2852233d2f5687130ca14e5703a3be4ab5c5ce6781",
+      "current_hash": "3a9109a223eab1b48d65ab79878202b6f721f16f762bf6877eab92f014f7de8a"
+    },
+    {
+      "sequence_number": 495,
+      "audit_id": "AUDIT-217feefe",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\integrity_mismatch.txt",
+        "size": 18,
+        "sha256": "492fd50bf4ac7a56a271d32d8e18720b8f5f80e177fe0680cae6520e0c5c258e"
+      },
+      "operator": "SYSTEM",
+      "case_id": "8a8b19c4-a947-4288-9330-63990eb3d2db",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.161152+00:00",
+      "previous_hash": "3a9109a223eab1b48d65ab79878202b6f721f16f762bf6877eab92f014f7de8a",
+      "current_hash": "57bbde07abd4d4ae0c1fa6ff10f732e7837c868e395c61361abc00bc9112865a"
+    },
+    {
+      "sequence_number": 496,
+      "audit_id": "AUDIT-65546151",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_INTEGRITY_FAILED",
+      "event_data": {
+        "expected": "492fd50bf4ac7a56a271d32d8e18720b8f5f80e177fe0680cae6520e0c5c258e",
+        "observed": "c6ae6552b7fbc09075cb7827d828ba9482a43355061c4f2c8d61750d5e9fc853"
+      },
+      "operator": "SYSTEM",
+      "case_id": "8a8b19c4-a947-4288-9330-63990eb3d2db",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.191911+00:00",
+      "previous_hash": "57bbde07abd4d4ae0c1fa6ff10f732e7837c868e395c61361abc00bc9112865a",
+      "current_hash": "ca3d3c5d53b3949865478eceb28cea98b80059d670ccd56d233e726d9bc5f184"
+    },
+    {
+      "sequence_number": 497,
+      "audit_id": "AUDIT-4e08c787",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 7 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "d65d7f6b-5a0d-4ef1-a4d7-419e96859c5a",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.239617+00:00",
+      "previous_hash": "ca3d3c5d53b3949865478eceb28cea98b80059d670ccd56d233e726d9bc5f184",
+      "current_hash": "178706e3263d7c5e8017cc1db91c479386f34e60e5cb9257e1e32ff1d284c691"
+    },
+    {
+      "sequence_number": 498,
+      "audit_id": "AUDIT-a9d975d3",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\scan_ready.txt",
+        "size": 14,
+        "sha256": "7f56554e8d517ec568958f386fba1d29b2c412ac36a1f97f1f6c4622e0107901"
+      },
+      "operator": "SYSTEM",
+      "case_id": "d65d7f6b-5a0d-4ef1-a4d7-419e96859c5a",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.273417+00:00",
+      "previous_hash": "178706e3263d7c5e8017cc1db91c479386f34e60e5cb9257e1e32ff1d284c691",
+      "current_hash": "6decb3ecb945abd34dc83f6cd203ab05acba02dbb2dd0276576be4585c5ec589"
+    },
+    {
+      "sequence_number": 499,
+      "audit_id": "AUDIT-00c02a5c",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_CREATED",
+      "event_data": {
+        "scan_job_id": "SCAN-edb36b"
+      },
+      "operator": "SYSTEM",
+      "case_id": "d65d7f6b-5a0d-4ef1-a4d7-419e96859c5a",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.309978+00:00",
+      "previous_hash": "6decb3ecb945abd34dc83f6cd203ab05acba02dbb2dd0276576be4585c5ec589",
+      "current_hash": "51fb0a2dc01f1cd193917d2e2f24054c20b84e3fd5b74be3800b34e64e584458"
+    },
+    {
+      "sequence_number": 500,
+      "audit_id": "AUDIT-9f1d2760",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 7 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "72a9a355-0f32-4c71-864a-f45a2f2fd82c",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.348442+00:00",
+      "previous_hash": "51fb0a2dc01f1cd193917d2e2f24054c20b84e3fd5b74be3800b34e64e584458",
+      "current_hash": "cbd20bf946b64563618898eff756f157edebb338fc7519a6eaaabca2ef6b48e8"
+    },
+    {
+      "sequence_number": 501,
+      "audit_id": "AUDIT-ae1bcfaa",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\scan_not_ready.txt",
+        "size": 9,
+        "sha256": "330010f40240ecd83defa493b21a57b0504ddea6d30810be14e06debba8ad55b"
+      },
+      "operator": "SYSTEM",
+      "case_id": "72a9a355-0f32-4c71-864a-f45a2f2fd82c",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.385100+00:00",
+      "previous_hash": "cbd20bf946b64563618898eff756f157edebb338fc7519a6eaaabca2ef6b48e8",
+      "current_hash": "d3c1723de2751cc935d31f8118eb6c7e9ac4a415ba01c55592b462de43108a26"
+    },
+    {
+      "sequence_number": 502,
+      "audit_id": "AUDIT-8c104713",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_INTEGRITY_FAILED",
+      "event_data": {
+        "expected": "330010f40240ecd83defa493b21a57b0504ddea6d30810be14e06debba8ad55b",
+        "observed": "c0bd4ae2e5f48edd608e22ce224d37b525d48df8b2082b92519114a0521615f1"
+      },
+      "operator": "SYSTEM",
+      "case_id": "72a9a355-0f32-4c71-864a-f45a2f2fd82c",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.414979+00:00",
+      "previous_hash": "d3c1723de2751cc935d31f8118eb6c7e9ac4a415ba01c55592b462de43108a26",
+      "current_hash": "bf4ff3ec42700aacd390a015ea6295f2a937debc75dc5e44448426c28437d7b6"
+    },
+    {
+      "sequence_number": 503,
+      "audit_id": "AUDIT-d3487ff9",
+      "operation_type": "SANITIZATION",
+      "event_type": "SANITIZATION_CREATED",
+      "event_data": {
+        "job_id": "FJOB-90eb9e40",
+        "target_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\sanitization_targets\\execute_test.txt"
+      },
+      "operator": "SYSTEM",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.542997+00:00",
+      "previous_hash": "bf4ff3ec42700aacd390a015ea6295f2a937debc75dc5e44448426c28437d7b6",
+      "current_hash": "1bf852e20df5bab2bb83ab04b31a3f3f4c8daff46245cebf45493adf480dbee5"
+    },
+    {
+      "sequence_number": 504,
+      "audit_id": "AUDIT-43523553",
+      "operation_type": "SANITIZATION",
+      "event_type": "SANITIZATION_COMPLETED",
+      "event_data": {
+        "job_id": "FJOB-90eb9e40",
+        "method": "DEMO_LOGICAL_ERASURE"
+      },
+      "operator": "SYSTEM",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.596869+00:00",
+      "previous_hash": "1bf852e20df5bab2bb83ab04b31a3f3f4c8daff46245cebf45493adf480dbee5",
+      "current_hash": "051472d0a9af86b5d142ef60d0ae8686ae426d233bdcb1253b48ae3e9f6c267c"
+    },
+    {
+      "sequence_number": 505,
+      "audit_id": "AUDIT-28e8483f",
+      "operation_type": "SANITIZATION",
+      "event_type": "SANITIZATION_CREATED",
+      "event_data": {
+        "job_id": "FJOB-7efe233d",
+        "target_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\sanitization_targets\\modified_test.txt"
+      },
+      "operator": "SYSTEM",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.643616+00:00",
+      "previous_hash": "051472d0a9af86b5d142ef60d0ae8686ae426d233bdcb1253b48ae3e9f6c267c",
+      "current_hash": "f3397efc7c686448e0b263b53551a50d4fa818031c8d719295b6bdf02b9fe7fb"
+    },
+    {
+      "sequence_number": 506,
+      "audit_id": "AUDIT-80819e7c",
+      "operation_type": "SANITIZATION",
+      "event_type": "SANITIZATION_BLOCKED",
+      "event_data": {
+        "job_id": "FJOB-7efe233d",
+        "reason": "Target path does not exist."
+      },
+      "operator": "SYSTEM",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.675287+00:00",
+      "previous_hash": "f3397efc7c686448e0b263b53551a50d4fa818031c8d719295b6bdf02b9fe7fb",
+      "current_hash": "787ab447b8e5e7d0519d94d9c731b536850827525455dec22f8a720be26590ec"
+    },
+    {
+      "sequence_number": 507,
+      "audit_id": "AUDIT-1680bac7",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 9 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "ef853797-04b5-4640-aa71-3c2b90b2a9c3",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.707613+00:00",
+      "previous_hash": "787ab447b8e5e7d0519d94d9c731b536850827525455dec22f8a720be26590ec",
+      "current_hash": "056662f58f6072fc865413dce17c3ee2a4fb24ae0ea9de27f93ede298c09ebe3"
+    },
+    {
+      "sequence_number": 508,
+      "audit_id": "AUDIT-850a1ab3",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\test_recon_jpeg.bin",
+        "size": 630,
+        "sha256": "21eca66c53ddf04a7bceaa79eb63ee3228ea825e1b8ff3dc03f2cdf234620a43"
+      },
+      "operator": "SYSTEM",
+      "case_id": "ef853797-04b5-4640-aa71-3c2b90b2a9c3",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.743671+00:00",
+      "previous_hash": "056662f58f6072fc865413dce17c3ee2a4fb24ae0ea9de27f93ede298c09ebe3",
+      "current_hash": "4b1b09a6fbaa31434bd5ca8b1eba919a8705dd401d66bfb9af6834ba1e39062d"
+    },
+    {
+      "sequence_number": 509,
+      "audit_id": "AUDIT-1c65c850",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_CREATED",
+      "event_data": {
+        "scan_job_id": "SCAN-dd18ee"
+      },
+      "operator": "SYSTEM",
+      "case_id": "ef853797-04b5-4640-aa71-3c2b90b2a9c3",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.777997+00:00",
+      "previous_hash": "4b1b09a6fbaa31434bd5ca8b1eba919a8705dd401d66bfb9af6834ba1e39062d",
+      "current_hash": "12702ffd2c16132c72583bc3a78084f41ed436b807a90fcb39df91c97fbf8d07"
+    },
+    {
+      "sequence_number": 510,
+      "audit_id": "AUDIT-7fa9d6a4",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_STARTED",
+      "event_data": {
+        "scan_job_id": "SCAN-dd18ee"
+      },
+      "operator": "SYSTEM",
+      "case_id": "ef853797-04b5-4640-aa71-3c2b90b2a9c3",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.828550+00:00",
+      "previous_hash": "12702ffd2c16132c72583bc3a78084f41ed436b807a90fcb39df91c97fbf8d07",
+      "current_hash": "779ebe59714234025f8fdd04465aaeedcd7e4da1ee91417e6a7970991da38fd7"
+    },
+    {
+      "sequence_number": 511,
+      "audit_id": "AUDIT-09db12bb",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SIGNATURE_DETECTED",
+      "event_data": {
+        "count": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "ef853797-04b5-4640-aa71-3c2b90b2a9c3",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.846909+00:00",
+      "previous_hash": "779ebe59714234025f8fdd04465aaeedcd7e4da1ee91417e6a7970991da38fd7",
+      "current_hash": "c80653346730c359f184be6a6d9520b96d2a7126a684e3edda025a93fbe2bcb3"
+    },
+    {
+      "sequence_number": 512,
+      "audit_id": "AUDIT-7238e827",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-e49137b4",
+        "type": "JPEG"
+      },
+      "operator": "SYSTEM",
+      "case_id": "ef853797-04b5-4640-aa71-3c2b90b2a9c3",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.880962+00:00",
+      "previous_hash": "c80653346730c359f184be6a6d9520b96d2a7126a684e3edda025a93fbe2bcb3",
+      "current_hash": "546e424a497c02ed144450faf200b11e4525ce7a527eeb2c2596ea94a4299002"
+    },
+    {
+      "sequence_number": 513,
+      "audit_id": "AUDIT-fef9fa69",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_COMPLETED",
+      "event_data": {
+        "scan_job_id": "SCAN-dd18ee",
+        "candidates": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "ef853797-04b5-4640-aa71-3c2b90b2a9c3",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.913517+00:00",
+      "previous_hash": "546e424a497c02ed144450faf200b11e4525ce7a527eeb2c2596ea94a4299002",
+      "current_hash": "1b981e07651be718999941d0fe18e5319da655673360b48123784dd733d2154b"
+    },
+    {
+      "sequence_number": 514,
+      "audit_id": "AUDIT-b0de4eb2",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "RECONSTRUCTION_STARTED",
+      "event_data": {
+        "candidate_id": "CAND-e49137b4"
+      },
+      "operator": "SYSTEM",
+      "case_id": "ef853797-04b5-4640-aa71-3c2b90b2a9c3",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.971445+00:00",
+      "previous_hash": "1b981e07651be718999941d0fe18e5319da655673360b48123784dd733d2154b",
+      "current_hash": "3893e88b7f98259340c94c04e30d892b214cb1a907252f0bbf7c5b5f83598c74"
+    },
+    {
+      "sequence_number": 515,
+      "audit_id": "AUDIT-46b54917",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "RECOVERED_FILE_CREATED",
+      "event_data": {
+        "recovered_file_id": "REC-6d8ca62f",
+        "hash": "70744e93816e459f6912f9e1ad5de48210233905e957e9f3c4f3b98ad1d828a6",
+        "status": "RECOVERED"
+      },
+      "operator": "SYSTEM",
+      "case_id": "ef853797-04b5-4640-aa71-3c2b90b2a9c3",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:06.997733+00:00",
+      "previous_hash": "3893e88b7f98259340c94c04e30d892b214cb1a907252f0bbf7c5b5f83598c74",
+      "current_hash": "e77983464dfa2803a62ce733c278f29ff85a595aa2d3c3343588d3b73436c114"
+    },
+    {
+      "sequence_number": 516,
+      "audit_id": "AUDIT-183e8ec8",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 9 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "0322761b-5d1e-4f90-9c1d-4dd869662edb",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.037270+00:00",
+      "previous_hash": "e77983464dfa2803a62ce733c278f29ff85a595aa2d3c3343588d3b73436c114",
+      "current_hash": "bf9a0a79bdd2a5a1bd528c920cf7b010e79c29a8815d77e8aa1cd5a1d3b7012f"
+    },
+    {
+      "sequence_number": 517,
+      "audit_id": "AUDIT-078a34ad",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\test_recon_jpeg_partial.bin",
+        "size": 624,
+        "sha256": "4d8bd03da50e0d872bcaa715265b979d602028df76cf5ab51fef13afaf851652"
+      },
+      "operator": "SYSTEM",
+      "case_id": "0322761b-5d1e-4f90-9c1d-4dd869662edb",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.079214+00:00",
+      "previous_hash": "bf9a0a79bdd2a5a1bd528c920cf7b010e79c29a8815d77e8aa1cd5a1d3b7012f",
+      "current_hash": "ebf07510c56a8600c36ee37005c8f1b806af7435e383c8db83a60a9556ed3427"
+    },
+    {
+      "sequence_number": 518,
+      "audit_id": "AUDIT-1495eb1d",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_CREATED",
+      "event_data": {
+        "scan_job_id": "SCAN-613f51"
+      },
+      "operator": "SYSTEM",
+      "case_id": "0322761b-5d1e-4f90-9c1d-4dd869662edb",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.117598+00:00",
+      "previous_hash": "ebf07510c56a8600c36ee37005c8f1b806af7435e383c8db83a60a9556ed3427",
+      "current_hash": "c055f22257799aea8f309ee98e61d4b1fb68f110f6f8cf0fe420dede21f6bd5f"
+    },
+    {
+      "sequence_number": 519,
+      "audit_id": "AUDIT-b4473bb2",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_STARTED",
+      "event_data": {
+        "scan_job_id": "SCAN-613f51"
+      },
+      "operator": "SYSTEM",
+      "case_id": "0322761b-5d1e-4f90-9c1d-4dd869662edb",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.168154+00:00",
+      "previous_hash": "c055f22257799aea8f309ee98e61d4b1fb68f110f6f8cf0fe420dede21f6bd5f",
+      "current_hash": "55f775191510082509885b6e9edbd02f030c308aea9f2cb293149f1971a5a83f"
+    },
+    {
+      "sequence_number": 520,
+      "audit_id": "AUDIT-5c4c755b",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SIGNATURE_DETECTED",
+      "event_data": {
+        "count": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "0322761b-5d1e-4f90-9c1d-4dd869662edb",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.187515+00:00",
+      "previous_hash": "55f775191510082509885b6e9edbd02f030c308aea9f2cb293149f1971a5a83f",
+      "current_hash": "dae0dd3cd5fec3e2dce81f226f3e4d489d0d9c5d04948de8314476a6361cd41c"
+    },
+    {
+      "sequence_number": 521,
+      "audit_id": "AUDIT-0394ec59",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-c78fb27c",
+        "type": "JPEG"
+      },
+      "operator": "SYSTEM",
+      "case_id": "0322761b-5d1e-4f90-9c1d-4dd869662edb",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.220454+00:00",
+      "previous_hash": "dae0dd3cd5fec3e2dce81f226f3e4d489d0d9c5d04948de8314476a6361cd41c",
+      "current_hash": "5c802df4114a84b37788616a90ce2c653f3e6c38f93ba97ac9d064d03bcb74fa"
+    },
+    {
+      "sequence_number": 522,
+      "audit_id": "AUDIT-4f235cb5",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_COMPLETED",
+      "event_data": {
+        "scan_job_id": "SCAN-613f51",
+        "candidates": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "0322761b-5d1e-4f90-9c1d-4dd869662edb",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.251657+00:00",
+      "previous_hash": "5c802df4114a84b37788616a90ce2c653f3e6c38f93ba97ac9d064d03bcb74fa",
+      "current_hash": "92d9f45b62ca40fd041bf1a745734a7ba7795b1a7c32bfcb90fcaa6d55bc8dff"
+    },
+    {
+      "sequence_number": 523,
+      "audit_id": "AUDIT-bc053045",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "RECONSTRUCTION_STARTED",
+      "event_data": {
+        "candidate_id": "CAND-c78fb27c"
+      },
+      "operator": "SYSTEM",
+      "case_id": "0322761b-5d1e-4f90-9c1d-4dd869662edb",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.318838+00:00",
+      "previous_hash": "92d9f45b62ca40fd041bf1a745734a7ba7795b1a7c32bfcb90fcaa6d55bc8dff",
+      "current_hash": "abe187c6f24cc103ba64b0b531a809521645d8486d6f05d6118902985712b541"
+    },
+    {
+      "sequence_number": 524,
+      "audit_id": "AUDIT-d36943ed",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "RECOVERED_FILE_CREATED",
+      "event_data": {
+        "recovered_file_id": "REC-ff04e29b",
+        "hash": "9b37aeb3fe2f8206ecedaee0dae92f55907e995da632d967514e744b308d9a92",
+        "status": "PARTIAL"
+      },
+      "operator": "SYSTEM",
+      "case_id": "0322761b-5d1e-4f90-9c1d-4dd869662edb",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.345759+00:00",
+      "previous_hash": "abe187c6f24cc103ba64b0b531a809521645d8486d6f05d6118902985712b541",
+      "current_hash": "3d4190584aa6ac28ad2cb0013170c5b58180f07deddff67381c9cb4e3a0cffb0"
+    },
+    {
+      "sequence_number": 525,
+      "audit_id": "AUDIT-f61acd94",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 9 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "dffe5301-23db-47f1-9b74-2ef9e0701e0b",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.388553+00:00",
+      "previous_hash": "3d4190584aa6ac28ad2cb0013170c5b58180f07deddff67381c9cb4e3a0cffb0",
+      "current_hash": "198fceae815b4dd6f3c8cca9bb0032bc25d97947b92d5188e5603783a9bef25a"
+    },
+    {
+      "sequence_number": 526,
+      "audit_id": "AUDIT-f609dc38",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\test_recon_png_fail.bin",
+        "size": 628,
+        "sha256": "4dfebd1ef1a181e990ef94af44b3a6967b7d6b98a635d35bc0851b362fb7685a"
+      },
+      "operator": "SYSTEM",
+      "case_id": "dffe5301-23db-47f1-9b74-2ef9e0701e0b",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.431254+00:00",
+      "previous_hash": "198fceae815b4dd6f3c8cca9bb0032bc25d97947b92d5188e5603783a9bef25a",
+      "current_hash": "2879dd0049be6a5e619c987924e23df407703e7f9934f80131c680e97b040b0e"
+    },
+    {
+      "sequence_number": 527,
+      "audit_id": "AUDIT-eb49b781",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_CREATED",
+      "event_data": {
+        "scan_job_id": "SCAN-036685"
+      },
+      "operator": "SYSTEM",
+      "case_id": "dffe5301-23db-47f1-9b74-2ef9e0701e0b",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.464747+00:00",
+      "previous_hash": "2879dd0049be6a5e619c987924e23df407703e7f9934f80131c680e97b040b0e",
+      "current_hash": "c4dc628cb0eed551640eb229c1cf29b4f45d592d3d3ccf7a66955206c460b45a"
+    },
+    {
+      "sequence_number": 528,
+      "audit_id": "AUDIT-f99a0a36",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_STARTED",
+      "event_data": {
+        "scan_job_id": "SCAN-036685"
+      },
+      "operator": "SYSTEM",
+      "case_id": "dffe5301-23db-47f1-9b74-2ef9e0701e0b",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.509778+00:00",
+      "previous_hash": "c4dc628cb0eed551640eb229c1cf29b4f45d592d3d3ccf7a66955206c460b45a",
+      "current_hash": "3df11ced4676be6b31e1ee721f0fddd39703b615d826de8a9128b8b28c709738"
+    },
+    {
+      "sequence_number": 529,
+      "audit_id": "AUDIT-ea01d431",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SIGNATURE_DETECTED",
+      "event_data": {
+        "count": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "dffe5301-23db-47f1-9b74-2ef9e0701e0b",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.526779+00:00",
+      "previous_hash": "3df11ced4676be6b31e1ee721f0fddd39703b615d826de8a9128b8b28c709738",
+      "current_hash": "932b21a86f1cc1d98d869c485a96853f4e4bf340023241049baf3a40038c49f5"
+    },
+    {
+      "sequence_number": 530,
+      "audit_id": "AUDIT-f197b4f5",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-bb0d7857",
+        "type": "PNG"
+      },
+      "operator": "SYSTEM",
+      "case_id": "dffe5301-23db-47f1-9b74-2ef9e0701e0b",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.551298+00:00",
+      "previous_hash": "932b21a86f1cc1d98d869c485a96853f4e4bf340023241049baf3a40038c49f5",
+      "current_hash": "1782a6a40e38ec6eb91de5e9c5e36f9ab26448996ba48e70cdbe744ce70b2aa4"
+    },
+    {
+      "sequence_number": 531,
+      "audit_id": "AUDIT-5712f16f",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_COMPLETED",
+      "event_data": {
+        "scan_job_id": "SCAN-036685",
+        "candidates": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "dffe5301-23db-47f1-9b74-2ef9e0701e0b",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.578962+00:00",
+      "previous_hash": "1782a6a40e38ec6eb91de5e9c5e36f9ab26448996ba48e70cdbe744ce70b2aa4",
+      "current_hash": "c143001cddcdf55ef37949719102a9b399f84e496015b352f30597e74b748c53"
+    },
+    {
+      "sequence_number": 532,
+      "audit_id": "AUDIT-cecfba95",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "RECONSTRUCTION_STARTED",
+      "event_data": {
+        "candidate_id": "CAND-bb0d7857"
+      },
+      "operator": "SYSTEM",
+      "case_id": "dffe5301-23db-47f1-9b74-2ef9e0701e0b",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.622865+00:00",
+      "previous_hash": "c143001cddcdf55ef37949719102a9b399f84e496015b352f30597e74b748c53",
+      "current_hash": "cd0dacd2e18abbe6c48bbaae1a50ccbb7fe9d3db1ab39f637d346eecf31c2138"
+    },
+    {
+      "sequence_number": 533,
+      "audit_id": "AUDIT-169c10aa",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "RECONSTRUCTION_FAILED",
+      "event_data": {
+        "candidate_id": "CAND-bb0d7857",
+        "reason": "Compatible fragment sequence could not be established; PNG IEND missing"
+      },
+      "operator": "SYSTEM",
+      "case_id": "dffe5301-23db-47f1-9b74-2ef9e0701e0b",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.637610+00:00",
+      "previous_hash": "cd0dacd2e18abbe6c48bbaae1a50ccbb7fe9d3db1ab39f637d346eecf31c2138",
+      "current_hash": "ce6d941b15c5ded6b1734cbebbcc3a634aca4bcc2b2a9b245f2fc76e29bcac40"
+    },
+    {
+      "sequence_number": 534,
+      "audit_id": "AUDIT-67237555",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 9 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "745df846-1209-4899-9693-926f821556c0",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.663292+00:00",
+      "previous_hash": "ce6d941b15c5ded6b1734cbebbcc3a634aca4bcc2b2a9b245f2fc76e29bcac40",
+      "current_hash": "f33515c4c16eb9186acad711aa6b0f63a181d27ca0f5a9c5982b66d6f67c26b6"
+    },
+    {
+      "sequence_number": 535,
+      "audit_id": "AUDIT-78f994f1",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\test_recon_pdf.bin",
+        "size": 634,
+        "sha256": "3614bde561f85aa35661ef535cf64d3fb9ae3ead7999ba3d3ab8b153305e260e"
+      },
+      "operator": "SYSTEM",
+      "case_id": "745df846-1209-4899-9693-926f821556c0",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.698827+00:00",
+      "previous_hash": "f33515c4c16eb9186acad711aa6b0f63a181d27ca0f5a9c5982b66d6f67c26b6",
+      "current_hash": "e7701885df561122a09dcd0e34adf5cfe12d285ca7f209b17904ee65fe67dd66"
+    },
+    {
+      "sequence_number": 536,
+      "audit_id": "AUDIT-7459c3fb",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_CREATED",
+      "event_data": {
+        "scan_job_id": "SCAN-e8a7ba"
+      },
+      "operator": "SYSTEM",
+      "case_id": "745df846-1209-4899-9693-926f821556c0",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.734540+00:00",
+      "previous_hash": "e7701885df561122a09dcd0e34adf5cfe12d285ca7f209b17904ee65fe67dd66",
+      "current_hash": "0c488211709f2732e1ce663f0a80bfdbb161c9e1ac0cbc49a641f20639358acc"
+    },
+    {
+      "sequence_number": 537,
+      "audit_id": "AUDIT-9435d189",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_STARTED",
+      "event_data": {
+        "scan_job_id": "SCAN-e8a7ba"
+      },
+      "operator": "SYSTEM",
+      "case_id": "745df846-1209-4899-9693-926f821556c0",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.777645+00:00",
+      "previous_hash": "0c488211709f2732e1ce663f0a80bfdbb161c9e1ac0cbc49a641f20639358acc",
+      "current_hash": "20201d99c5494f5ac4217dbc6cd7033d9f5d01154ceac9c8a8b40d5e6e163935"
+    },
+    {
+      "sequence_number": 538,
+      "audit_id": "AUDIT-a9e657f6",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SIGNATURE_DETECTED",
+      "event_data": {
+        "count": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "745df846-1209-4899-9693-926f821556c0",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.794022+00:00",
+      "previous_hash": "20201d99c5494f5ac4217dbc6cd7033d9f5d01154ceac9c8a8b40d5e6e163935",
+      "current_hash": "c29300ddb9e093fa8cd0743c2b8db435af3351036d40d0246cbf38245ccf7461"
+    },
+    {
+      "sequence_number": 539,
+      "audit_id": "AUDIT-4cd5607a",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-d2908eb1",
+        "type": "PDF"
+      },
+      "operator": "SYSTEM",
+      "case_id": "745df846-1209-4899-9693-926f821556c0",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.819508+00:00",
+      "previous_hash": "c29300ddb9e093fa8cd0743c2b8db435af3351036d40d0246cbf38245ccf7461",
+      "current_hash": "6786728b67d857960ee7f41e64d30684baa459b483842c6eb0d2eb1dd8559565"
+    },
+    {
+      "sequence_number": 540,
+      "audit_id": "AUDIT-8951ac0a",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_COMPLETED",
+      "event_data": {
+        "scan_job_id": "SCAN-e8a7ba",
+        "candidates": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "745df846-1209-4899-9693-926f821556c0",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.847408+00:00",
+      "previous_hash": "6786728b67d857960ee7f41e64d30684baa459b483842c6eb0d2eb1dd8559565",
+      "current_hash": "3da248cdf62cd503f3bd91deb09d1aa653df9ec347884263974f15ef0712522f"
+    },
+    {
+      "sequence_number": 541,
+      "audit_id": "AUDIT-30ec6796",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "RECONSTRUCTION_STARTED",
+      "event_data": {
+        "candidate_id": "CAND-d2908eb1"
+      },
+      "operator": "SYSTEM",
+      "case_id": "745df846-1209-4899-9693-926f821556c0",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.891864+00:00",
+      "previous_hash": "3da248cdf62cd503f3bd91deb09d1aa653df9ec347884263974f15ef0712522f",
+      "current_hash": "c09d156b0833452f1336530fb8931d901d59c1661aeb725f316b07c21b64c291"
+    },
+    {
+      "sequence_number": 542,
+      "audit_id": "AUDIT-948df677",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "RECOVERED_FILE_CREATED",
+      "event_data": {
+        "recovered_file_id": "REC-243b41e8",
+        "hash": "4e55619d39aab4a2a3b453a9e828f4e5cc0b88df0d1e37437eb7088d5142716f",
+        "status": "RECOVERED"
+      },
+      "operator": "SYSTEM",
+      "case_id": "745df846-1209-4899-9693-926f821556c0",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.921162+00:00",
+      "previous_hash": "c09d156b0833452f1336530fb8931d901d59c1661aeb725f316b07c21b64c291",
+      "current_hash": "1c17121a1602fcf8e7a5e4de2cc3fa355bbd1d34659b85fca205bd609012dd6f"
+    },
+    {
+      "sequence_number": 543,
+      "audit_id": "AUDIT-9fabcc05",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 9 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "b34c7eac-1d61-40b7-b044-e22becc47d61",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.952604+00:00",
+      "previous_hash": "1c17121a1602fcf8e7a5e4de2cc3fa355bbd1d34659b85fca205bd609012dd6f",
+      "current_hash": "df723d725ae70bec9425df941fd905ce79660591b2c075ddf34d1c397ddad9db"
+    },
+    {
+      "sequence_number": 544,
+      "audit_id": "AUDIT-727f4fed",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\test_recon_integrity.bin",
+        "size": 619,
+        "sha256": "d8d07875425cf1bf05beb9a57b73c64d53a9acc2148096547a0bbd762397bb24"
+      },
+      "operator": "SYSTEM",
+      "case_id": "b34c7eac-1d61-40b7-b044-e22becc47d61",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:07.991449+00:00",
+      "previous_hash": "df723d725ae70bec9425df941fd905ce79660591b2c075ddf34d1c397ddad9db",
+      "current_hash": "11395883c3239e3ebabebf37ff49a88db54bb88996899a6d55001a7c64af1661"
+    },
+    {
+      "sequence_number": 545,
+      "audit_id": "AUDIT-6358d611",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_CREATED",
+      "event_data": {
+        "scan_job_id": "SCAN-6b21c8"
+      },
+      "operator": "SYSTEM",
+      "case_id": "b34c7eac-1d61-40b7-b044-e22becc47d61",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.025677+00:00",
+      "previous_hash": "11395883c3239e3ebabebf37ff49a88db54bb88996899a6d55001a7c64af1661",
+      "current_hash": "34aa08a184756c757fc3da6b15a6d1a8510d7f965269c2d29ed9d4db64339774"
+    },
+    {
+      "sequence_number": 546,
+      "audit_id": "AUDIT-98086f9f",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_STARTED",
+      "event_data": {
+        "scan_job_id": "SCAN-6b21c8"
+      },
+      "operator": "SYSTEM",
+      "case_id": "b34c7eac-1d61-40b7-b044-e22becc47d61",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.077061+00:00",
+      "previous_hash": "34aa08a184756c757fc3da6b15a6d1a8510d7f965269c2d29ed9d4db64339774",
+      "current_hash": "b3b9175663e8cb2a64708c23dc4b5d687008253258d0d6d69389896d0cf8e20a"
+    },
+    {
+      "sequence_number": 547,
+      "audit_id": "AUDIT-517298b1",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SIGNATURE_DETECTED",
+      "event_data": {
+        "count": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "b34c7eac-1d61-40b7-b044-e22becc47d61",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.102020+00:00",
+      "previous_hash": "b3b9175663e8cb2a64708c23dc4b5d687008253258d0d6d69389896d0cf8e20a",
+      "current_hash": "82e3d2bade9abbb2deba9295177eca4a38f5e21bc6f4bc9dfb9ce6a631150ce7"
+    },
+    {
+      "sequence_number": 548,
+      "audit_id": "AUDIT-c85114e1",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-b208e084",
+        "type": "JPEG"
+      },
+      "operator": "SYSTEM",
+      "case_id": "b34c7eac-1d61-40b7-b044-e22becc47d61",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.132359+00:00",
+      "previous_hash": "82e3d2bade9abbb2deba9295177eca4a38f5e21bc6f4bc9dfb9ce6a631150ce7",
+      "current_hash": "8fefa8e30c2921e62cd264adce41670390ed7cfb8c42b02a017e29f7042d2e9e"
+    },
+    {
+      "sequence_number": 549,
+      "audit_id": "AUDIT-35fd30eb",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_COMPLETED",
+      "event_data": {
+        "scan_job_id": "SCAN-6b21c8",
+        "candidates": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "b34c7eac-1d61-40b7-b044-e22becc47d61",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.166591+00:00",
+      "previous_hash": "8fefa8e30c2921e62cd264adce41670390ed7cfb8c42b02a017e29f7042d2e9e",
+      "current_hash": "6d7ae4f18ee9405b56324c3f187e68f883bdcff39078ba09e80b3c9378099032"
+    },
+    {
+      "sequence_number": 551,
+      "audit_id": "AUDIT-33bfcd45",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 8 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "6c16453c-635b-4765-9ad8-d7d90b28aa27",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.613856+00:00",
+      "previous_hash": "6d7ae4f18ee9405b56324c3f187e68f883bdcff39078ba09e80b3c9378099032",
+      "current_hash": "191d4ef4b416079171991638106472612c9ad5c7cbeafa5b5463ec0e948b0d39"
+    },
+    {
+      "sequence_number": 552,
+      "audit_id": "AUDIT-fcbf3e0e",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\test_jpeg.bin",
+        "size": 619,
+        "sha256": "d8d07875425cf1bf05beb9a57b73c64d53a9acc2148096547a0bbd762397bb24"
+      },
+      "operator": "SYSTEM",
+      "case_id": "6c16453c-635b-4765-9ad8-d7d90b28aa27",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.660927+00:00",
+      "previous_hash": "191d4ef4b416079171991638106472612c9ad5c7cbeafa5b5463ec0e948b0d39",
+      "current_hash": "94d2bf088f31737e1741211bbb5100a1c036724fc4e451a8bf0541f6115281e5"
+    },
+    {
+      "sequence_number": 553,
+      "audit_id": "AUDIT-197c215e",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_CREATED",
+      "event_data": {
+        "scan_job_id": "SCAN-9b1c10"
+      },
+      "operator": "SYSTEM",
+      "case_id": "6c16453c-635b-4765-9ad8-d7d90b28aa27",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.698340+00:00",
+      "previous_hash": "94d2bf088f31737e1741211bbb5100a1c036724fc4e451a8bf0541f6115281e5",
+      "current_hash": "57c5a73c246a884fcf62f6b78dd442f62cff0d414aed51fc66ca0a0b1823a887"
+    },
+    {
+      "sequence_number": 554,
+      "audit_id": "AUDIT-35b1b935",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_STARTED",
+      "event_data": {
+        "scan_job_id": "SCAN-9b1c10"
+      },
+      "operator": "SYSTEM",
+      "case_id": "6c16453c-635b-4765-9ad8-d7d90b28aa27",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.744617+00:00",
+      "previous_hash": "57c5a73c246a884fcf62f6b78dd442f62cff0d414aed51fc66ca0a0b1823a887",
+      "current_hash": "a258d2cce5b212ecd4ee896e7f6a8d27291d018ff2925cbc8cc425cb7e424dc9"
+    },
+    {
+      "sequence_number": 555,
+      "audit_id": "AUDIT-efe7afc7",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SIGNATURE_DETECTED",
+      "event_data": {
+        "count": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "6c16453c-635b-4765-9ad8-d7d90b28aa27",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.765915+00:00",
+      "previous_hash": "a258d2cce5b212ecd4ee896e7f6a8d27291d018ff2925cbc8cc425cb7e424dc9",
+      "current_hash": "2dfa0b8a432ced2d35b5a986b4320ac8bf546a300b3f1c52b0b076452b2c2bb2"
+    },
+    {
+      "sequence_number": 556,
+      "audit_id": "AUDIT-1f8ed686",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-4cbfd04d",
+        "type": "JPEG"
+      },
+      "operator": "SYSTEM",
+      "case_id": "6c16453c-635b-4765-9ad8-d7d90b28aa27",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.797419+00:00",
+      "previous_hash": "2dfa0b8a432ced2d35b5a986b4320ac8bf546a300b3f1c52b0b076452b2c2bb2",
+      "current_hash": "2ebcf8106bb810ba64c97148827bb92ac5dbb65fd841cdb9ad440a160a8b16be"
+    },
+    {
+      "sequence_number": 557,
+      "audit_id": "AUDIT-b92a9c80",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_COMPLETED",
+      "event_data": {
+        "scan_job_id": "SCAN-9b1c10",
+        "candidates": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "6c16453c-635b-4765-9ad8-d7d90b28aa27",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.827086+00:00",
+      "previous_hash": "2ebcf8106bb810ba64c97148827bb92ac5dbb65fd841cdb9ad440a160a8b16be",
+      "current_hash": "5aa5ab91a7343e93fadab43576c0c0cd68cafe38a9c7ebbb6d47b123c4ae4d1a"
+    },
+    {
+      "sequence_number": 558,
+      "audit_id": "AUDIT-34748feb",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 8 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "bd55379b-6654-4e95-bf48-9c4dbdcf40d8",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.878903+00:00",
+      "previous_hash": "5aa5ab91a7343e93fadab43576c0c0cd68cafe38a9c7ebbb6d47b123c4ae4d1a",
+      "current_hash": "45a66cf60329079160b1a012a09ebf922917f0258edaaeaba005557a34341434"
+    },
+    {
+      "sequence_number": 559,
+      "audit_id": "AUDIT-4ede841b",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\test_mixed.bin",
+        "size": 1000,
+        "sha256": "a0652778afcdbab83fb23a9aa7994d8aae530f40f8482b2ade7873ba57f0b075"
+      },
+      "operator": "SYSTEM",
+      "case_id": "bd55379b-6654-4e95-bf48-9c4dbdcf40d8",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.922010+00:00",
+      "previous_hash": "45a66cf60329079160b1a012a09ebf922917f0258edaaeaba005557a34341434",
+      "current_hash": "d156490173c87a37a10238481935fc8425d014b34ecbb18e2bfa8845abfcaf9e"
+    },
+    {
+      "sequence_number": 560,
+      "audit_id": "AUDIT-1afd7548",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_CREATED",
+      "event_data": {
+        "scan_job_id": "SCAN-eaaa22"
+      },
+      "operator": "SYSTEM",
+      "case_id": "bd55379b-6654-4e95-bf48-9c4dbdcf40d8",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:08.954852+00:00",
+      "previous_hash": "d156490173c87a37a10238481935fc8425d014b34ecbb18e2bfa8845abfcaf9e",
+      "current_hash": "35f43957cc29f450d2ea58daaff9effb5f59284c49249177349a0c9ffcb64018"
+    },
+    {
+      "sequence_number": 561,
+      "audit_id": "AUDIT-e8374aee",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_STARTED",
+      "event_data": {
+        "scan_job_id": "SCAN-eaaa22"
+      },
+      "operator": "SYSTEM",
+      "case_id": "bd55379b-6654-4e95-bf48-9c4dbdcf40d8",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.000537+00:00",
+      "previous_hash": "35f43957cc29f450d2ea58daaff9effb5f59284c49249177349a0c9ffcb64018",
+      "current_hash": "eeb74d0f722e399aea98b303d5b0a776aef70db8691c2ef992763612e10fa399"
+    },
+    {
+      "sequence_number": 562,
+      "audit_id": "AUDIT-6c6b0a03",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SIGNATURE_DETECTED",
+      "event_data": {
+        "count": 2
+      },
+      "operator": "SYSTEM",
+      "case_id": "bd55379b-6654-4e95-bf48-9c4dbdcf40d8",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.022736+00:00",
+      "previous_hash": "eeb74d0f722e399aea98b303d5b0a776aef70db8691c2ef992763612e10fa399",
+      "current_hash": "3c98beb272838f5a937c246df618278cb67f06f31decdc0fffdf0c2068b5cf77"
+    },
+    {
+      "sequence_number": 563,
+      "audit_id": "AUDIT-7ae59fef",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-9e6bbf58",
+        "type": "JPEG"
+      },
+      "operator": "SYSTEM",
+      "case_id": "bd55379b-6654-4e95-bf48-9c4dbdcf40d8",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.050323+00:00",
+      "previous_hash": "3c98beb272838f5a937c246df618278cb67f06f31decdc0fffdf0c2068b5cf77",
+      "current_hash": "6b313c1918297e0d78e17d04172c5708c127f688a95f78404fe4861b6bfc13ae"
+    },
+    {
+      "sequence_number": 564,
+      "audit_id": "AUDIT-a8fb47fe",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-01b8d677",
+        "type": "PNG"
+      },
+      "operator": "SYSTEM",
+      "case_id": "bd55379b-6654-4e95-bf48-9c4dbdcf40d8",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.062025+00:00",
+      "previous_hash": "6b313c1918297e0d78e17d04172c5708c127f688a95f78404fe4861b6bfc13ae",
+      "current_hash": "8fbc515c5941ba2a8bf0623b9693f4416946e7d0beba99f996a4c5165dd1ae12"
+    },
+    {
+      "sequence_number": 565,
+      "audit_id": "AUDIT-b1795aed",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_COMPLETED",
+      "event_data": {
+        "scan_job_id": "SCAN-eaaa22",
+        "candidates": 2
+      },
+      "operator": "SYSTEM",
+      "case_id": "bd55379b-6654-4e95-bf48-9c4dbdcf40d8",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.091445+00:00",
+      "previous_hash": "8fbc515c5941ba2a8bf0623b9693f4416946e7d0beba99f996a4c5165dd1ae12",
+      "current_hash": "4d35df7901f57661367ecc2d65d5cfff4c6876b3c700dbd722a5545127080001"
+    },
+    {
+      "sequence_number": 566,
+      "audit_id": "AUDIT-fee0ec26",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 8 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "9d44a331-8f45-4af8-88a1-707a031ef515",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.143310+00:00",
+      "previous_hash": "4d35df7901f57661367ecc2d65d5cfff4c6876b3c700dbd722a5545127080001",
+      "current_hash": "c277002970db821729c07a7b5d69fb6e5b9e26ccdfd387a5568b8da1b101ab71"
+    },
+    {
+      "sequence_number": 567,
+      "audit_id": "AUDIT-0b16daa1",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\test_docx.bin",
+        "size": 2000,
+        "sha256": "84b60626210eea81b16f3910f3928aa7c47ee05b6575049c2af95c7878a9a4bf"
+      },
+      "operator": "SYSTEM",
+      "case_id": "9d44a331-8f45-4af8-88a1-707a031ef515",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.177859+00:00",
+      "previous_hash": "c277002970db821729c07a7b5d69fb6e5b9e26ccdfd387a5568b8da1b101ab71",
+      "current_hash": "a2b5591f4883586e781041277bdcd6e883111353409c7bb82755c4e3820beb0c"
+    },
+    {
+      "sequence_number": 568,
+      "audit_id": "AUDIT-acfc8899",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_CREATED",
+      "event_data": {
+        "scan_job_id": "SCAN-e1a65a"
+      },
+      "operator": "SYSTEM",
+      "case_id": "9d44a331-8f45-4af8-88a1-707a031ef515",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.208387+00:00",
+      "previous_hash": "a2b5591f4883586e781041277bdcd6e883111353409c7bb82755c4e3820beb0c",
+      "current_hash": "cb48d8e2c396192ee7f42fc1ab5d36cf219b499cf3363c56002f86418b894f7c"
+    },
+    {
+      "sequence_number": 569,
+      "audit_id": "AUDIT-a8e00eb4",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_STARTED",
+      "event_data": {
+        "scan_job_id": "SCAN-e1a65a"
+      },
+      "operator": "SYSTEM",
+      "case_id": "9d44a331-8f45-4af8-88a1-707a031ef515",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.251851+00:00",
+      "previous_hash": "cb48d8e2c396192ee7f42fc1ab5d36cf219b499cf3363c56002f86418b894f7c",
+      "current_hash": "ea63facea711f215e3fa2e75cb72f44fada29324a7f15d6d4b7d665d75882845"
+    },
+    {
+      "sequence_number": 570,
+      "audit_id": "AUDIT-91050b14",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SIGNATURE_DETECTED",
+      "event_data": {
+        "count": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "9d44a331-8f45-4af8-88a1-707a031ef515",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.269507+00:00",
+      "previous_hash": "ea63facea711f215e3fa2e75cb72f44fada29324a7f15d6d4b7d665d75882845",
+      "current_hash": "34650db6e993d4eede389988f22d6c1c5143171dc3ac8907537792bb28813817"
+    },
+    {
+      "sequence_number": 571,
+      "audit_id": "AUDIT-88d8a7b1",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-9c59a76d",
+        "type": "DOCX"
+      },
+      "operator": "SYSTEM",
+      "case_id": "9d44a331-8f45-4af8-88a1-707a031ef515",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.292850+00:00",
+      "previous_hash": "34650db6e993d4eede389988f22d6c1c5143171dc3ac8907537792bb28813817",
+      "current_hash": "a986ae1bd231bccc70b2463997e77a1a2815812c15fd176a15a1e61aed776e19"
+    },
+    {
+      "sequence_number": 572,
+      "audit_id": "AUDIT-84481630",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_COMPLETED",
+      "event_data": {
+        "scan_job_id": "SCAN-e1a65a",
+        "candidates": 1
+      },
+      "operator": "SYSTEM",
+      "case_id": "9d44a331-8f45-4af8-88a1-707a031ef515",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.318561+00:00",
+      "previous_hash": "a986ae1bd231bccc70b2463997e77a1a2815812c15fd176a15a1e61aed776e19",
+      "current_hash": "ff02ea047089c02a8fedc6db3960706435fbd5d0e7e1d72710c92bd3f40c458b"
+    },
+    {
+      "sequence_number": 573,
+      "audit_id": "AUDIT-479b554c",
+      "operation_type": "CASE_MANAGEMENT",
+      "event_type": "CASE_CREATED",
+      "event_data": {
+        "name": "Phase 8 Case"
+      },
+      "operator": "SYSTEM",
+      "case_id": "65d9b8f3-b049-461f-9bdf-4eaeb931e28d",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.359360+00:00",
+      "previous_hash": "ff02ea047089c02a8fedc6db3960706435fbd5d0e7e1d72710c92bd3f40c458b",
+      "current_hash": "c6174c0d444c7b712cdf8d2006cf4d843f372b2f15d29c1995674526268bb7e1"
+    },
+    {
+      "sequence_number": 574,
+      "audit_id": "AUDIT-7b96a3c5",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\test_tampered.bin",
+        "size": 800,
+        "sha256": "d3c2b3dbff279b181edb7f2d2f9a3a073fdb4a8e92e9f4e01842e8fbbb641281"
+      },
+      "operator": "SYSTEM",
+      "case_id": "65d9b8f3-b049-461f-9bdf-4eaeb931e28d",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.394288+00:00",
+      "previous_hash": "c6174c0d444c7b712cdf8d2006cf4d843f372b2f15d29c1995674526268bb7e1",
+      "current_hash": "6f839975851b854ab336a3932cdf01a77ebb1daa8f6def41e86543d8c2bdfdab"
+    },
+    {
+      "sequence_number": 575,
+      "audit_id": "AUDIT-c12a89a7",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_CREATED",
+      "event_data": {
+        "scan_job_id": "SCAN-26cb9e"
+      },
+      "operator": "SYSTEM",
+      "case_id": "65d9b8f3-b049-461f-9bdf-4eaeb931e28d",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.430600+00:00",
+      "previous_hash": "6f839975851b854ab336a3932cdf01a77ebb1daa8f6def41e86543d8c2bdfdab",
+      "current_hash": "6148367782ab7c87657f5c22435c9e8f113a62bb2cb4083c671d0b23db4df930"
+    },
+    {
+      "sequence_number": 576,
+      "audit_id": "AUDIT-9495ed44",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "EVIDENCE_INTEGRITY_FAILED",
+      "event_data": {
+        "expected": "d3c2b3dbff279b181edb7f2d2f9a3a073fdb4a8e92e9f4e01842e8fbbb641281",
+        "observed": "8b34ac95f9c47267c8607585a1cf9ef9fdec080bde995bde2448fe4a37acb93e"
+      },
+      "operator": "SYSTEM",
+      "case_id": "65d9b8f3-b049-461f-9bdf-4eaeb931e28d",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:09.475474+00:00",
+      "previous_hash": "6148367782ab7c87657f5c22435c9e8f113a62bb2cb4083c671d0b23db4df930",
+      "current_hash": "56f33e13c0c29fda51aef0004333da13d64c45488363f10a373d4d549c9dcb28"
+    },
+    {
+      "sequence_number": 577,
+      "audit_id": "AUDIT-f99a2685",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 6
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.659499+00:00",
+      "previous_hash": "56f33e13c0c29fda51aef0004333da13d64c45488363f10a373d4d549c9dcb28",
+      "current_hash": "64f948fa6eb84a5d16c2d0cd8f2779fb5d44761ef6f9cfa55d071d8bea6cbf6a"
+    },
+    {
+      "sequence_number": 578,
+      "audit_id": "AUDIT-d8ec427c",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 4
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.677250+00:00",
+      "previous_hash": "64f948fa6eb84a5d16c2d0cd8f2779fb5d44761ef6f9cfa55d071d8bea6cbf6a",
+      "current_hash": "64c6e284f96b6a3a6d10fe8bccf570305d61064b51afc9c42b3f622c731854b7"
+    },
+    {
+      "sequence_number": 579,
+      "audit_id": "AUDIT-a0d53baf",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 8
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.688669+00:00",
+      "previous_hash": "64c6e284f96b6a3a6d10fe8bccf570305d61064b51afc9c42b3f622c731854b7",
+      "current_hash": "fd11ef6daf0fe1516a2ea4a497b3312e8d46436e298147bfb38dd9f602fd46a9"
+    },
+    {
+      "sequence_number": 580,
+      "audit_id": "AUDIT-1b37fd24",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 9
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.700685+00:00",
+      "previous_hash": "fd11ef6daf0fe1516a2ea4a497b3312e8d46436e298147bfb38dd9f602fd46a9",
+      "current_hash": "0714ba4e7fa830786854377d134f0f2fb755e2c0dd69d8933d776ef09affeec8"
+    },
+    {
+      "sequence_number": 581,
+      "audit_id": "AUDIT-6486b87c",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 10
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.711957+00:00",
+      "previous_hash": "0714ba4e7fa830786854377d134f0f2fb755e2c0dd69d8933d776ef09affeec8",
+      "current_hash": "ae9ebf6b5965f21a8c0cf24dd19ef572752c67e258339423ed6c90b72bf7ef7b"
+    },
+    {
+      "sequence_number": 582,
+      "audit_id": "AUDIT-ac482314",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 11
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.722834+00:00",
+      "previous_hash": "ae9ebf6b5965f21a8c0cf24dd19ef572752c67e258339423ed6c90b72bf7ef7b",
+      "current_hash": "523084dbbec07d793090826a6e03abaef06d6a83a7311a13bd87e204dd4abd69"
+    },
+    {
+      "sequence_number": 583,
+      "audit_id": "AUDIT-b903dd52",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 5
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.734608+00:00",
+      "previous_hash": "523084dbbec07d793090826a6e03abaef06d6a83a7311a13bd87e204dd4abd69",
+      "current_hash": "9475e544e52a1df3826226b5beab65543d87f51018b0816e8a89f40029c9a2b6"
+    },
+    {
+      "sequence_number": 584,
+      "audit_id": "AUDIT-36447ac9",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 3
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.748226+00:00",
+      "previous_hash": "9475e544e52a1df3826226b5beab65543d87f51018b0816e8a89f40029c9a2b6",
+      "current_hash": "a75cf67dc8069af5fa56a1281c9809d49a1ff7e0ac75e674653b3fbe4c1869a7"
+    },
+    {
+      "sequence_number": 585,
+      "audit_id": "AUDIT-b78b8fa5",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 13
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.764848+00:00",
+      "previous_hash": "a75cf67dc8069af5fa56a1281c9809d49a1ff7e0ac75e674653b3fbe4c1869a7",
+      "current_hash": "1ee8c593c6d0230e0e56db907fed3d0b4393a8766fd6cc3e5bc98a412d49228f"
+    },
+    {
+      "sequence_number": 586,
+      "audit_id": "AUDIT-f282ebf9",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 0
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.774749+00:00",
+      "previous_hash": "1ee8c593c6d0230e0e56db907fed3d0b4393a8766fd6cc3e5bc98a412d49228f",
+      "current_hash": "d3a140c0177a95b5d592d747737b70a864d8182c8c4bb89af82690ac839639de"
+    },
+    {
+      "sequence_number": 587,
+      "audit_id": "AUDIT-bd565f89",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 7
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.784595+00:00",
+      "previous_hash": "d3a140c0177a95b5d592d747737b70a864d8182c8c4bb89af82690ac839639de",
+      "current_hash": "386f77dabe9f1a5cc9b2c28051bb3cba5fd88a411e18ce12d9c1e5b0b99d8397"
+    },
+    {
+      "sequence_number": 588,
+      "audit_id": "AUDIT-23364bcb",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 1
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.793677+00:00",
+      "previous_hash": "386f77dabe9f1a5cc9b2c28051bb3cba5fd88a411e18ce12d9c1e5b0b99d8397",
+      "current_hash": "fb7bfdca7b740134a9309408e11e2aa68b9377f28f7b62b291618c33dba87fed"
+    },
+    {
+      "sequence_number": 589,
+      "audit_id": "AUDIT-fb4e3111",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 2
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.802266+00:00",
+      "previous_hash": "fb7bfdca7b740134a9309408e11e2aa68b9377f28f7b62b291618c33dba87fed",
+      "current_hash": "5684932787a62a47a21d6ca1e59bc3f8a95352f2dbe226edb8beb0f1f3e4ec5d"
+    },
+    {
+      "sequence_number": 590,
+      "audit_id": "AUDIT-ce59d6d4",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 14
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.811653+00:00",
+      "previous_hash": "5684932787a62a47a21d6ca1e59bc3f8a95352f2dbe226edb8beb0f1f3e4ec5d",
+      "current_hash": "524816e46bf7ad79711ce0a9cc5f98c3218837380fcd4b2c479f4e1e477945b3"
+    },
+    {
+      "sequence_number": 591,
+      "audit_id": "AUDIT-634dd2b2",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 12
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.822317+00:00",
+      "previous_hash": "524816e46bf7ad79711ce0a9cc5f98c3218837380fcd4b2c479f4e1e477945b3",
+      "current_hash": "7d29bc71ef3d0e13360b8524a64545a229c1a279e2256b1f5e54da79a40c0975"
+    },
+    {
+      "sequence_number": 592,
+      "audit_id": "AUDIT-08018457",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 15
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.833109+00:00",
+      "previous_hash": "7d29bc71ef3d0e13360b8524a64545a229c1a279e2256b1f5e54da79a40c0975",
+      "current_hash": "ab4d75a67d575c2a1867e3cd26ecb2737b7b0c594139aef4fdd2d550dfdd0ecf"
+    },
+    {
+      "sequence_number": 593,
+      "audit_id": "AUDIT-609d6aed",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 16
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.844504+00:00",
+      "previous_hash": "ab4d75a67d575c2a1867e3cd26ecb2737b7b0c594139aef4fdd2d550dfdd0ecf",
+      "current_hash": "85acd7b96d00110014c8564627d06eff016bd004cafa5a771e66bebdf3dcf482"
+    },
+    {
+      "sequence_number": 594,
+      "audit_id": "AUDIT-5ff0dda4",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 17
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.854207+00:00",
+      "previous_hash": "85acd7b96d00110014c8564627d06eff016bd004cafa5a771e66bebdf3dcf482",
+      "current_hash": "b4c2ddac29190c591fe89c5f1c56aee5f31b3a965746c56b09a6f696e358444a"
+    },
+    {
+      "sequence_number": 595,
+      "audit_id": "AUDIT-6feb0356",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 18
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.862765+00:00",
+      "previous_hash": "b4c2ddac29190c591fe89c5f1c56aee5f31b3a965746c56b09a6f696e358444a",
+      "current_hash": "9bde6f7a5e5ff6e0b59086b88dc525507efbe4a88e098e031a4d44f59671f8ae"
+    },
+    {
+      "sequence_number": 596,
+      "audit_id": "AUDIT-77bc2926",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 19
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.871845+00:00",
+      "previous_hash": "9bde6f7a5e5ff6e0b59086b88dc525507efbe4a88e098e031a4d44f59671f8ae",
+      "current_hash": "bb0e50d90484f880754d8761f1791fa3099583bdbbb74107680073959c0ba9aa"
+    },
+    {
+      "sequence_number": 597,
+      "audit_id": "AUDIT-55270186",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 20
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.880900+00:00",
+      "previous_hash": "bb0e50d90484f880754d8761f1791fa3099583bdbbb74107680073959c0ba9aa",
+      "current_hash": "4ff633805e430eae743f66690725f3e299dd9d9e5d29c83e0800b6df49078d5b"
+    },
+    {
+      "sequence_number": 598,
+      "audit_id": "AUDIT-b1f1b44d",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 21
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.891614+00:00",
+      "previous_hash": "4ff633805e430eae743f66690725f3e299dd9d9e5d29c83e0800b6df49078d5b",
+      "current_hash": "7517990d9d2903375318dbb77283eb128e8aa8cd1984f16a467b96cd7498ac3d"
+    },
+    {
+      "sequence_number": 599,
+      "audit_id": "AUDIT-aad03c93",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 22
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.901241+00:00",
+      "previous_hash": "7517990d9d2903375318dbb77283eb128e8aa8cd1984f16a467b96cd7498ac3d",
+      "current_hash": "065db3662fa42d4ea3a9efbbe6e81200f9ac48f47f917041ddba47e1c20c7e00"
+    },
+    {
+      "sequence_number": 600,
+      "audit_id": "AUDIT-e79ac7df",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 23
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.912107+00:00",
+      "previous_hash": "065db3662fa42d4ea3a9efbbe6e81200f9ac48f47f917041ddba47e1c20c7e00",
+      "current_hash": "786561aa3a2a68614938847c2c77fbde5d43b1a043f9707ade2ac8874786d97f"
+    },
+    {
+      "sequence_number": 601,
+      "audit_id": "AUDIT-32f0137c",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 24
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.921254+00:00",
+      "previous_hash": "786561aa3a2a68614938847c2c77fbde5d43b1a043f9707ade2ac8874786d97f",
+      "current_hash": "508afe103140992a6f8e7e32cec7ad7ddca757438d3e0c57e35d7c5a6ef8f631"
+    },
+    {
+      "sequence_number": 602,
+      "audit_id": "AUDIT-42ea47fc",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 25
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.930048+00:00",
+      "previous_hash": "508afe103140992a6f8e7e32cec7ad7ddca757438d3e0c57e35d7c5a6ef8f631",
+      "current_hash": "6422dc21b7af8f290883093111f79c557447c4fde5af6a9bad590a7b9a91e40d"
+    },
+    {
+      "sequence_number": 603,
+      "audit_id": "AUDIT-480382c8",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 26
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.939162+00:00",
+      "previous_hash": "6422dc21b7af8f290883093111f79c557447c4fde5af6a9bad590a7b9a91e40d",
+      "current_hash": "26331915733d7aa1e0c3d59b220d26575e7971065297fe371437e3c6cb3e2608"
+    },
+    {
+      "sequence_number": 604,
+      "audit_id": "AUDIT-4642cde2",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 27
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.947565+00:00",
+      "previous_hash": "26331915733d7aa1e0c3d59b220d26575e7971065297fe371437e3c6cb3e2608",
+      "current_hash": "fc89234631dae304507c1b200656498bac8ba52376b472510c3303edf639a3cc"
+    },
+    {
+      "sequence_number": 605,
+      "audit_id": "AUDIT-34c23fb9",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 28
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.956382+00:00",
+      "previous_hash": "fc89234631dae304507c1b200656498bac8ba52376b472510c3303edf639a3cc",
+      "current_hash": "962c4bd1d7734eefe6049468564d0b19e44c13acaf0dca2909f1188eda7267ce"
+    },
+    {
+      "sequence_number": 606,
+      "audit_id": "AUDIT-038ce563",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 29
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.963775+00:00",
+      "previous_hash": "962c4bd1d7734eefe6049468564d0b19e44c13acaf0dca2909f1188eda7267ce",
+      "current_hash": "7eeb96af112b7009f65a3eeb306f9485198b7b09a7cdd43239a93c43dd88108b"
+    },
+    {
+      "sequence_number": 607,
+      "audit_id": "AUDIT-5757e12f",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 30
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.970743+00:00",
+      "previous_hash": "7eeb96af112b7009f65a3eeb306f9485198b7b09a7cdd43239a93c43dd88108b",
+      "current_hash": "84430d89fa72dfdb0aa2e9c025c2ae1cb3558723189ddb502d639fc39ade9bef"
+    },
+    {
+      "sequence_number": 608,
+      "audit_id": "AUDIT-e1b3c484",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 31
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.978339+00:00",
+      "previous_hash": "84430d89fa72dfdb0aa2e9c025c2ae1cb3558723189ddb502d639fc39ade9bef",
+      "current_hash": "7f061db7a22b8f38505609ee98ae4198f76aefc162e74ea2c7a187a99cf291ee"
+    },
+    {
+      "sequence_number": 609,
+      "audit_id": "AUDIT-d6d91d99",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 32
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.985400+00:00",
+      "previous_hash": "7f061db7a22b8f38505609ee98ae4198f76aefc162e74ea2c7a187a99cf291ee",
+      "current_hash": "61a0e9f75fcf16802341818e21957dffec5bcea06efbcc7d64a076d5c230dec3"
+    },
+    {
+      "sequence_number": 610,
+      "audit_id": "AUDIT-a57048bd",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 33
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:51.994074+00:00",
+      "previous_hash": "61a0e9f75fcf16802341818e21957dffec5bcea06efbcc7d64a076d5c230dec3",
+      "current_hash": "7a98d330bc86451811ea00bec2cd1e14047cd6d8df50df51ee903c499f519e6f"
+    },
+    {
+      "sequence_number": 611,
+      "audit_id": "AUDIT-76eaff83",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 34
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.002149+00:00",
+      "previous_hash": "7a98d330bc86451811ea00bec2cd1e14047cd6d8df50df51ee903c499f519e6f",
+      "current_hash": "e5cbc5933523603ade869223818ca7db8ecdfc83f5e40264c4ab1b01fe9de354"
+    },
+    {
+      "sequence_number": 612,
+      "audit_id": "AUDIT-631e8964",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 35
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.011627+00:00",
+      "previous_hash": "e5cbc5933523603ade869223818ca7db8ecdfc83f5e40264c4ab1b01fe9de354",
+      "current_hash": "9e77c733d8dcdbeba37856312968386ec6b39030a658307e5bb4cdc86ee5a3ac"
+    },
+    {
+      "sequence_number": 613,
+      "audit_id": "AUDIT-388d68ee",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 36
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.023392+00:00",
+      "previous_hash": "9e77c733d8dcdbeba37856312968386ec6b39030a658307e5bb4cdc86ee5a3ac",
+      "current_hash": "f759b91050b3d6bd40d9934b438f02e0fcaa6d08cfab7fb50dd1b41ec14c4984"
+    },
+    {
+      "sequence_number": 614,
+      "audit_id": "AUDIT-b01a8c22",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 37
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.033356+00:00",
+      "previous_hash": "f759b91050b3d6bd40d9934b438f02e0fcaa6d08cfab7fb50dd1b41ec14c4984",
+      "current_hash": "809ada014b96e895dc3569b0c92284d5a55ec8b761597fc42dfdceb3fe53237c"
+    },
+    {
+      "sequence_number": 615,
+      "audit_id": "AUDIT-833cb880",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 38
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.041953+00:00",
+      "previous_hash": "809ada014b96e895dc3569b0c92284d5a55ec8b761597fc42dfdceb3fe53237c",
+      "current_hash": "3b6ec1b0a77938afa2fd5f6381d3230f25464c4c6d97f730a47d18b68d7920fd"
+    },
+    {
+      "sequence_number": 616,
+      "audit_id": "AUDIT-98899648",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 39
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.051738+00:00",
+      "previous_hash": "3b6ec1b0a77938afa2fd5f6381d3230f25464c4c6d97f730a47d18b68d7920fd",
+      "current_hash": "909e51da04cf30bad2ffda2eb900b4dd45d3dd3457590fced6134ccb968653e2"
+    },
+    {
+      "sequence_number": 617,
+      "audit_id": "AUDIT-7531b8b9",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 40
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.060603+00:00",
+      "previous_hash": "909e51da04cf30bad2ffda2eb900b4dd45d3dd3457590fced6134ccb968653e2",
+      "current_hash": "768e3715f1d2a90c58e65bf9dffdd75f50f99c7e29ee989bf446ab58995814a3"
+    },
+    {
+      "sequence_number": 618,
+      "audit_id": "AUDIT-063c3a67",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 41
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.068698+00:00",
+      "previous_hash": "768e3715f1d2a90c58e65bf9dffdd75f50f99c7e29ee989bf446ab58995814a3",
+      "current_hash": "6585bf6c29a4722154e173c53ca177e10906ad4a921e6f7109039e1eb6d3c6d5"
+    },
+    {
+      "sequence_number": 619,
+      "audit_id": "AUDIT-c8aee65c",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 42
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.076140+00:00",
+      "previous_hash": "6585bf6c29a4722154e173c53ca177e10906ad4a921e6f7109039e1eb6d3c6d5",
+      "current_hash": "80ba6b7f32cef6a6561d29c26501a4971683d72cae5690602bed9eea9e003842"
+    },
+    {
+      "sequence_number": 620,
+      "audit_id": "AUDIT-2b9cfd90",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 43
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.084859+00:00",
+      "previous_hash": "80ba6b7f32cef6a6561d29c26501a4971683d72cae5690602bed9eea9e003842",
+      "current_hash": "adda1441570fe491a108c9e9e79208187a271247b0f0c2045032d377d4fc6dbf"
+    },
+    {
+      "sequence_number": 621,
+      "audit_id": "AUDIT-e0f0ee7b",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 44
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.092640+00:00",
+      "previous_hash": "adda1441570fe491a108c9e9e79208187a271247b0f0c2045032d377d4fc6dbf",
+      "current_hash": "b857cbc7ecdcbae30a1066ed427996a562e0af19dbe87beb616498400a2bebd6"
+    },
+    {
+      "sequence_number": 622,
+      "audit_id": "AUDIT-0dd0ed3b",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 45
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.101322+00:00",
+      "previous_hash": "b857cbc7ecdcbae30a1066ed427996a562e0af19dbe87beb616498400a2bebd6",
+      "current_hash": "2d9cf0ff7a93af7b23a1da9753929b9e8d82fb2bc99b2a33073c81213c18d7da"
+    },
+    {
+      "sequence_number": 623,
+      "audit_id": "AUDIT-ab09d7c0",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 46
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.110495+00:00",
+      "previous_hash": "2d9cf0ff7a93af7b23a1da9753929b9e8d82fb2bc99b2a33073c81213c18d7da",
+      "current_hash": "5737b8b57cd42400f330222aabf780d6df7558011788d1943f965f3510e91898"
+    },
+    {
+      "sequence_number": 624,
+      "audit_id": "AUDIT-a9ce3ad5",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 47
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.122420+00:00",
+      "previous_hash": "5737b8b57cd42400f330222aabf780d6df7558011788d1943f965f3510e91898",
+      "current_hash": "00c064ff153aaeae851c8af7b08f806f93d383d3fe0210efe259b4d6eda52985"
+    },
+    {
+      "sequence_number": 625,
+      "audit_id": "AUDIT-06f2a51b",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 48
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.132775+00:00",
+      "previous_hash": "00c064ff153aaeae851c8af7b08f806f93d383d3fe0210efe259b4d6eda52985",
+      "current_hash": "8a470b1205a0ab97276a02745a58384d184c605302fce38a79a6d4d2e6f2d10a"
+    },
+    {
+      "sequence_number": 626,
+      "audit_id": "AUDIT-7266a912",
+      "operation_type": "TEST_CONCURRENCY",
+      "event_type": "WORKER_PING",
+      "event_data": {
+        "worker_id": 49
+      },
+      "operator": "TESTER",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:38:52.141565+00:00",
+      "previous_hash": "8a470b1205a0ab97276a02745a58384d184c605302fce38a79a6d4d2e6f2d10a",
+      "current_hash": "b4e59051aeaca924760aa5d4247b71043d13eed11360b835d22a6d350b20d28f"
+    },
+    {
+      "sequence_number": 627,
+      "audit_id": "AUDIT-3ec17cb2",
+      "operation_type": "TST",
+      "event_type": "T1",
+      "event_data": {},
+      "operator": "SYSTEM",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:39:46.442305+00:00",
+      "previous_hash": "b4e59051aeaca924760aa5d4247b71043d13eed11360b835d22a6d350b20d28f",
+      "current_hash": "78ba0af141d9a8b453f49712b5c182c405db8c9781e445418fb3cda316b2e611"
+    },
+    {
+      "sequence_number": 628,
+      "audit_id": "AUDIT-2a94bc73",
+      "operation_type": "TST",
+      "event_type": "T2",
+      "event_data": {},
+      "operator": "SYSTEM",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:39:46.442305+00:00",
+      "previous_hash": "78ba0af141d9a8b453f49712b5c182c405db8c9781e445418fb3cda316b2e611",
+      "current_hash": "701cd9d504818376fdc7116e91ae8726072469638778eb9aaa555fb3bf7ef020"
+    },
+    {
+      "sequence_number": 629,
+      "audit_id": "AUDIT-8bbfef64",
+      "operation_type": "TST",
+      "event_type": "T3",
+      "event_data": {},
+      "operator": "SYSTEM",
+      "case_id": null,
+      "device_id": null,
+      "timestamp": "2026-08-28T17:39:46.442305+00:00",
+      "previous_hash": "701cd9d504818376fdc7116e91ae8726072469638778eb9aaa555fb3bf7ef020",
+      "current_hash": "c1d845760a82aacf5f4dc42e8e15a0928977bc225af33cc98fe755302dd0c122"
+    },
+    {
+      "sequence_number": 630,
+      "audit_id": "AUDIT-45bae6f1",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\synthetic_forensic_sample.bin",
+        "size": 1048576,
+        "sha256": "8b1ccdec1ac84d24cfbfef6cbb12dd9544f6eaf419d4617249ec9471e0c02b02"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:20.364813+00:00",
+      "previous_hash": "c1d845760a82aacf5f4dc42e8e15a0928977bc225af33cc98fe755302dd0c122",
+      "current_hash": "9c61870d637fb671eaeb7d6c7bcd4bf7c2aabab543a51b3a2f8d0da77f8175fc"
+    },
+    {
+      "sequence_number": 631,
+      "audit_id": "AUDIT-d555d098",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_VERIFIED",
+      "event_data": {
+        "observed_sha256": "8b1ccdec1ac84d24cfbfef6cbb12dd9544f6eaf419d4617249ec9471e0c02b02"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:22.419190+00:00",
+      "previous_hash": "9c61870d637fb671eaeb7d6c7bcd4bf7c2aabab543a51b3a2f8d0da77f8175fc",
+      "current_hash": "02f6ce35dc75158dc9febd26113086ad95c44f63b6523a0e3cf6f4755b224608"
+    },
+    {
+      "sequence_number": 632,
+      "audit_id": "AUDIT-cca75bd5",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_CREATED",
+      "event_data": {
+        "scan_job_id": "SCAN-e1128a"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:24.472079+00:00",
+      "previous_hash": "02f6ce35dc75158dc9febd26113086ad95c44f63b6523a0e3cf6f4755b224608",
+      "current_hash": "b1fc86d0124d817f0a93659cb56fa5ab1801dc1d8147d6722b3e6b2011892253"
+    },
+    {
+      "sequence_number": 633,
+      "audit_id": "AUDIT-8db2da75",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_STARTED",
+      "event_data": {
+        "scan_job_id": "SCAN-e1128a"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:26.542586+00:00",
+      "previous_hash": "b1fc86d0124d817f0a93659cb56fa5ab1801dc1d8147d6722b3e6b2011892253",
+      "current_hash": "3342d88d828c851662227c1e85b26e574c09ec8ec08502d42333eb29e6ba7be7"
+    },
+    {
+      "sequence_number": 634,
+      "audit_id": "AUDIT-b925b0ce",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SIGNATURE_DETECTED",
+      "event_data": {
+        "count": 5
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:26.568372+00:00",
+      "previous_hash": "3342d88d828c851662227c1e85b26e574c09ec8ec08502d42333eb29e6ba7be7",
+      "current_hash": "bdf05aaf845c262afb29f20e613f49ff171ab908a2f12918d5a1f9809eedff55"
+    },
+    {
+      "sequence_number": 635,
+      "audit_id": "AUDIT-291fd9cc",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-e5b9a92b",
+        "type": "JPEG"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:26.606882+00:00",
+      "previous_hash": "bdf05aaf845c262afb29f20e613f49ff171ab908a2f12918d5a1f9809eedff55",
+      "current_hash": "8f84e5a68e7ea95fc9cfe4e606688d40b5b03379892607f204c1e1d3e944c839"
+    },
+    {
+      "sequence_number": 636,
+      "audit_id": "AUDIT-955fdee8",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-92cf997a",
+        "type": "PNG"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:26.621347+00:00",
+      "previous_hash": "8f84e5a68e7ea95fc9cfe4e606688d40b5b03379892607f204c1e1d3e944c839",
+      "current_hash": "b2c85bf8d4234e8dd26c2b07d6ead53ead807757302afe15b43c8ba1170329f3"
+    },
+    {
+      "sequence_number": 637,
+      "audit_id": "AUDIT-b87bcab4",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-ced2bfa3",
+        "type": "PDF"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:26.632655+00:00",
+      "previous_hash": "b2c85bf8d4234e8dd26c2b07d6ead53ead807757302afe15b43c8ba1170329f3",
+      "current_hash": "0e1faf9856666d9bfd476ecbd377b3f9bf8a9401908d943551d1381e7377a3c9"
+    },
+    {
+      "sequence_number": 638,
+      "audit_id": "AUDIT-210666be",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-a30c9577",
+        "type": "ZIP"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:26.648183+00:00",
+      "previous_hash": "0e1faf9856666d9bfd476ecbd377b3f9bf8a9401908d943551d1381e7377a3c9",
+      "current_hash": "4da6e1d2ece0d93bf39f09afb2a8d04a1851137de15d3593a8892462ebe6f4cf"
+    },
+    {
+      "sequence_number": 639,
+      "audit_id": "AUDIT-4ecba585",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-45c5b43b",
+        "type": "ZIP"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:26.663125+00:00",
+      "previous_hash": "4da6e1d2ece0d93bf39f09afb2a8d04a1851137de15d3593a8892462ebe6f4cf",
+      "current_hash": "b12949fe3c868770a4c747c0d098c2bdb0b458c660e7b98fb6e2741c6c6eb510"
+    },
+    {
+      "sequence_number": 640,
+      "audit_id": "AUDIT-d254033c",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_COMPLETED",
+      "event_data": {
+        "scan_job_id": "SCAN-e1128a",
+        "candidates": 5
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:26.696536+00:00",
+      "previous_hash": "b12949fe3c868770a4c747c0d098c2bdb0b458c660e7b98fb6e2741c6c6eb510",
+      "current_hash": "ecdbf8a3cc28ada9812bfe696fccbf18bcab80f285ec086fc480cc966fe23d7e"
+    },
+    {
+      "sequence_number": 641,
+      "audit_id": "AUDIT-1ddc1f70",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "RECONSTRUCTION_STARTED",
+      "event_data": {
+        "candidate_id": "CAND-e5b9a92b"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:30.773425+00:00",
+      "previous_hash": "ecdbf8a3cc28ada9812bfe696fccbf18bcab80f285ec086fc480cc966fe23d7e",
+      "current_hash": "b144e43a30896e0464203934a86c1a2ce47f9e957a7472fc022d708b308db668"
+    },
+    {
+      "sequence_number": 642,
+      "audit_id": "AUDIT-2740bdd1",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "RECOVERED_FILE_CREATED",
+      "event_data": {
+        "recovered_file_id": "REC-accc3ce1",
+        "hash": "3c285c1824e1885a4f5daf05f6f254e9deadbb8c833acd4f7287a72322d3e3fb",
+        "status": "RECOVERED"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:30.804929+00:00",
+      "previous_hash": "b144e43a30896e0464203934a86c1a2ce47f9e957a7472fc022d708b308db668",
+      "current_hash": "6fbc1a14f60d0870dd550a1280e7065f139399106aba1f512ac9a4c3c6e138cf"
+    },
+    {
+      "sequence_number": 643,
+      "audit_id": "AUDIT-02d1ff19",
+      "operation_type": "CERTIFICATION",
+      "event_type": "CERTIFICATE_GENERATION_STARTED",
+      "event_data": {
+        "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+        "evidence_id": "cfc4a86a-5661-46aa-a931-84e6283b8cbb"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:41:32.852905+00:00",
+      "previous_hash": "6fbc1a14f60d0870dd550a1280e7065f139399106aba1f512ac9a4c3c6e138cf",
+      "current_hash": "5759d0deaf234820820fa2c66df40a4eb1e05b58e1cad6ce9d75832b3ddeab4b"
+    },
+    {
+      "sequence_number": 646,
+      "audit_id": "AUDIT-99d99f3f",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_REGISTERED",
+      "event_data": {
+        "source_path": "C:\\Users\\HP\\OneDrive\\Desktop\\SIH\\demo\\evidence\\synthetic_forensic_sample.bin",
+        "size": 1048576,
+        "sha256": "49836627559529fe0fe300953b93f9747b7c0666af9b63a7b9da8274bcc4d723"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:16.778283+00:00",
+      "previous_hash": "5759d0deaf234820820fa2c66df40a4eb1e05b58e1cad6ce9d75832b3ddeab4b",
+      "current_hash": "4432d265005b3a3dfa95cc5de718fdecba55cd150e2dfd142e2612afb2a896e4"
+    },
+    {
+      "sequence_number": 647,
+      "audit_id": "AUDIT-aa7874d2",
+      "operation_type": "EVIDENCE_MANAGEMENT",
+      "event_type": "EVIDENCE_VERIFIED",
+      "event_data": {
+        "observed_sha256": "49836627559529fe0fe300953b93f9747b7c0666af9b63a7b9da8274bcc4d723"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:18.822033+00:00",
+      "previous_hash": "4432d265005b3a3dfa95cc5de718fdecba55cd150e2dfd142e2612afb2a896e4",
+      "current_hash": "9ba8c9a160087190f82be21b71b6439f72660da925e902af4b98a0911940ea58"
+    },
+    {
+      "sequence_number": 648,
+      "audit_id": "AUDIT-8ce31309",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_CREATED",
+      "event_data": {
+        "scan_job_id": "SCAN-2988aa"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:20.863412+00:00",
+      "previous_hash": "9ba8c9a160087190f82be21b71b6439f72660da925e902af4b98a0911940ea58",
+      "current_hash": "6f6825aa3281ec541adde3e530db5c9e5780bdd609a778b14658954626950a1e"
+    },
+    {
+      "sequence_number": 649,
+      "audit_id": "AUDIT-2f35ef41",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_STARTED",
+      "event_data": {
+        "scan_job_id": "SCAN-2988aa"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:22.939559+00:00",
+      "previous_hash": "6f6825aa3281ec541adde3e530db5c9e5780bdd609a778b14658954626950a1e",
+      "current_hash": "9703d387ca4711cf489e9754e5a1a42764af5631d56b4507f93d1c33a7566a3b"
+    },
+    {
+      "sequence_number": 650,
+      "audit_id": "AUDIT-83dcb35b",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SIGNATURE_DETECTED",
+      "event_data": {
+        "count": 5
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:22.968390+00:00",
+      "previous_hash": "9703d387ca4711cf489e9754e5a1a42764af5631d56b4507f93d1c33a7566a3b",
+      "current_hash": "9237fc82d99122028e0e8c561588740f999f63287dfac05b865e240fddc7eb9a"
+    },
+    {
+      "sequence_number": 651,
+      "audit_id": "AUDIT-2dd681f5",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-a0ab6d2e",
+        "type": "JPEG"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:23.007184+00:00",
+      "previous_hash": "9237fc82d99122028e0e8c561588740f999f63287dfac05b865e240fddc7eb9a",
+      "current_hash": "fb186aa9b49413cbc15e6c45f596f754f0b2b2a317a3cadb35cc35a59db4a2c8"
+    },
+    {
+      "sequence_number": 652,
+      "audit_id": "AUDIT-c1f4219a",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-bbbeb2cc",
+        "type": "PNG"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:23.022282+00:00",
+      "previous_hash": "fb186aa9b49413cbc15e6c45f596f754f0b2b2a317a3cadb35cc35a59db4a2c8",
+      "current_hash": "63d3fe6219ba21a78969a8613b3cfc1eee55d3b9402fb3163747bcce7d2d572d"
+    },
+    {
+      "sequence_number": 653,
+      "audit_id": "AUDIT-43ca5e0d",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-22001801",
+        "type": "PDF"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:23.035192+00:00",
+      "previous_hash": "63d3fe6219ba21a78969a8613b3cfc1eee55d3b9402fb3163747bcce7d2d572d",
+      "current_hash": "0d4befe70185de96deddbe136154a4e519969b31119dc34b3c7b4c500893a02b"
+    },
+    {
+      "sequence_number": 654,
+      "audit_id": "AUDIT-3c50564e",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-1282c1a2",
+        "type": "ZIP"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:23.052742+00:00",
+      "previous_hash": "0d4befe70185de96deddbe136154a4e519969b31119dc34b3c7b4c500893a02b",
+      "current_hash": "3b78822d18721caf463baed64753a36dfb0ddf86b0ca26de4966bfdfcfcb8075"
+    },
+    {
+      "sequence_number": 655,
+      "audit_id": "AUDIT-83fea455",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "CANDIDATE_CREATED",
+      "event_data": {
+        "candidate_id": "CAND-e030dc9b",
+        "type": "ZIP"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:23.068652+00:00",
+      "previous_hash": "3b78822d18721caf463baed64753a36dfb0ddf86b0ca26de4966bfdfcfcb8075",
+      "current_hash": "7dd918e98af332a94371546e93d98fb1bcd89d8059bb3625abd791676fc1f2ca"
+    },
+    {
+      "sequence_number": 656,
+      "audit_id": "AUDIT-252062a1",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "SCAN_COMPLETED",
+      "event_data": {
+        "scan_job_id": "SCAN-2988aa",
+        "candidates": 5
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:23.106486+00:00",
+      "previous_hash": "7dd918e98af332a94371546e93d98fb1bcd89d8059bb3625abd791676fc1f2ca",
+      "current_hash": "cc144b77bc84d8d46262750db1da218426af5766bfd8fe8f9fbc5be9cc268e4b"
+    },
+    {
+      "sequence_number": 657,
+      "audit_id": "AUDIT-140f32a8",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "RECONSTRUCTION_STARTED",
+      "event_data": {
+        "candidate_id": "CAND-a0ab6d2e"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:27.172931+00:00",
+      "previous_hash": "cc144b77bc84d8d46262750db1da218426af5766bfd8fe8f9fbc5be9cc268e4b",
+      "current_hash": "d77eaa11d9881ea2ed7dba34bdaaa075db3c5cd49fdfba83468af802fa4619ee"
+    },
+    {
+      "sequence_number": 658,
+      "audit_id": "AUDIT-718b7be6",
+      "operation_type": "FORENSIC_ANALYSIS",
+      "event_type": "RECOVERED_FILE_CREATED",
+      "event_data": {
+        "recovered_file_id": "REC-980aeb90",
+        "hash": "244249262c7083d2ac496e0a566d20af30c17b1d47dccdcf901a3b9eddf622cf",
+        "status": "RECOVERED"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:27.211173+00:00",
+      "previous_hash": "d77eaa11d9881ea2ed7dba34bdaaa075db3c5cd49fdfba83468af802fa4619ee",
+      "current_hash": "316e9630a080dfc15df28634018d2c3217c3a74adbe39d37806064d76bc9169c"
+    },
+    {
+      "sequence_number": 659,
+      "audit_id": "AUDIT-f5cc58a4",
+      "operation_type": "CERTIFICATION",
+      "event_type": "CERTIFICATE_GENERATION_STARTED",
+      "event_data": {
+        "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+        "evidence_id": "d757ebdf-d24f-4d14-b599-544e59ce25b3"
+      },
+      "operator": "SYSTEM",
+      "case_id": "7130938d-b6b4-41d3-bec7-190629e45dff",
+      "device_id": null,
+      "timestamp": "2026-08-28T17:52:29.251003+00:00",
+      "previous_hash": "316e9630a080dfc15df28634018d2c3217c3a74adbe39d37806064d76bc9169c",
+      "current_hash": "9480bfefe24cfe8fbb13e4817b0bfe68e2f578fbe1f66bba0fa090df9e8cfd29"
+    }
+  ]
+}

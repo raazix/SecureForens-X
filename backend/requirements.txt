@@ -4,3 +4,10 @@ sqlalchemy
 psycopg[binary]
 pydantic
 pydantic-settings
+celery
+redis
+PyJWT
+passlib[bcrypt]
+bcrypt
+cryptography
+python-multipart
