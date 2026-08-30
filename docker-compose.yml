@@ -43,5 +43,22 @@ services:
       - ./backend:/app
       - ./demo:/app/demo
 
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: secureforens_frontend
+    restart: on-failure
+    depends_on:
+      - backend
+    ports:
+      - "5173:5173"
+    environment:
+      VITE_API_BASE_URL: "http://localhost:8000"
+      HOST: "0.0.0.0"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+
 volumes:
   secureforens_db_data:
