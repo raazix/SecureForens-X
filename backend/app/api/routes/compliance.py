@@ -142,16 +142,20 @@ def trigger_compliance_export(
     case = _check_case_access(db, current_user, case_id)
     
     import uuid
-    from backend.worker.export_tasks import generate_case_export
+    from worker.export_tasks import generate_case_export
     
     export_id = str(uuid.uuid4())
     export = models.CaseExport(
         id=export_id,
         case_id=case.id,
         organization_id=case.organization_id,
-        format="ZIP",
-        include_images=False,
-        status="QUEUED"
+        requested_by=current_user.id,
+        status="QUEUED",
+        format_version="1.0",
+        package_key=None,
+        package_sha256=None,
+        package_size=None,
+        manifest_sha256=None
     )
     db.add(export)
     db.commit()

@@ -13,6 +13,7 @@ from forensic_engine.validators import is_safe_evidence_path
 from forensic_engine.hashing import calculate_sha256, calculate_directory_sha256
 from forensic_engine.artifact_detector import detect_artifacts
 from storage import get_storage_provider
+from forensic_engine.acquisition.agent_source import AcquisitionInterruptedError
 
 PROJECT_ROOT = Path(os.path.abspath(os.path.join(os.path.dirname(__file__), "../../")))
 
@@ -302,6 +303,20 @@ def acquire_evidence_task(self, acquisition_job_id: str):
             raw_source.close()
 
     except Exception as exc:
+        # Non-retriable interruption from the acquisition source (physical disconnects)
+        if isinstance(exc, AcquisitionInterruptedError):
+            job = db.query(models.AcquisitionJob).filter(models.AcquisitionJob.id == acquisition_job_id).first()
+            if job:
+                job.status = "FAILED"
+                job.transfer_status = "INTERRUPTED"
+                job.error_message = str(exc)
+                if job.evidence_id:
+                    evidence = db.query(models.Evidence).filter(models.Evidence.id == job.evidence_id).first()
+                    if evidence:
+                        append_event(db, "EVIDENCE_ACQUISITION", "ACQUISITION_INTERRUPTED", {"reason": str(exc), "operation_id": job.operation_id}, case_id=evidence.case_id, device_id=evidence.source_device_id)
+                db.commit()
+            return f"Acquisition interrupted (non-retriable): {str(exc)}"
+
         if isinstance(exc, ValueError) or isinstance(exc, FileNotFoundError):
             job = db.query(models.AcquisitionJob).filter(models.AcquisitionJob.id == acquisition_job_id).first()
             if job:

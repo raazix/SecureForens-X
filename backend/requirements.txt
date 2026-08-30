@@ -11,3 +11,8 @@ passlib[bcrypt]
 bcrypt
 cryptography
 python-multipart
+pytest
+requests
+httpx2
+boto3
+alembic

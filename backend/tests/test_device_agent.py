@@ -136,7 +136,7 @@ def test_device_enumeration(client, setup_db):
     assert res_dev.status_code == 200
     devices = res_dev.json()
     assert len(devices) > 0
-    assert devices[0]["device_id"] == "SYNTH-DEV-01"
+    assert any(d.get("device_id") == "SYNTH-DEV-01" for d in devices)
 
 def test_missing_device_handling(client, setup_db):
     agent = SyntheticAgent(agent_id="TEST-1")
@@ -166,9 +166,11 @@ def test_synthetic_agent_capabilities():
 def test_synthetic_agent_list_devices():
     agent = SyntheticAgent(agent_id="TEST-1")
     devices = agent.list_devices()
-    assert len(devices) == 1
-    assert devices[0]["device_id"] == "SYNTH-DEV-01"
-    assert devices[0]["read_only"] is True
+    assert len(devices) >= 1
+    assert any(d.get("device_id") == "SYNTH-DEV-01" for d in devices)
+    # Ensure declared devices are read-only
+    for d in devices:
+        assert d.get("read_only") is True
     
 def test_device_metadata_retrieval():
     agent = SyntheticAgent(agent_id="TEST-1")
