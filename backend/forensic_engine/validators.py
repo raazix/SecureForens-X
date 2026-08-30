@@ -10,7 +10,10 @@ def is_safe_evidence_path(path_str: str, project_root: Path) -> Tuple[bool, str]
     try:
         evidence_root = (project_root / "demo" / "evidence").resolve()
         acquisitions_root = (project_root / "demo" / "acquisitions").resolve()
-        target = Path(path_str).resolve()
+        target = Path(path_str)
+        if not target.is_absolute():
+            target = project_root / target
+        target = target.resolve()
         
         # Verify it's within the allowed root
         is_in_evidence = str(target).lower().startswith(str(evidence_root).lower())

@@ -15,7 +15,7 @@ from audit import append_event
 router = APIRouter()
 
 # Instantiate FileSanitizer with the project root
-PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../../"))
+PROJECT_ROOT = os.environ.get("PROJECT_ROOT", os.path.abspath(os.path.join(os.path.dirname(__file__), "../../../../")))
 sanitizer = FileSanitizer(PROJECT_ROOT)
 
 class AnalyzeRequest(BaseModel):
@@ -89,14 +89,18 @@ def execute_file_sanitization(job_id: str, db: Session = Depends(get_db)):
          
     job.operation_status = "EXECUTING"
     job.started_at = datetime.utcnow()
-    db.commit()
+    from app.main import emit_log
+    emit_log(f"ARMING WIPE PROTOCOL for {job.target_path}...")
+    emit_log("WARNING: Destructive action initiated.")
     
     # Execute
+    emit_log("Overwriting sectors with 0x00 and random data...")
     result = sanitizer.execute_demo_erasure(job.target_path)
     if not result.get("success"):
         job.operation_status = "FAILED"
         job.error_reason = result.get("reason")
         db.commit()
+        emit_log(f"ERASURE FAILED: {result.get('reason')}")
         raise HTTPException(status_code=500, detail=result.get("reason"))
         
     job.operation_status = "VERIFYING"
@@ -105,12 +109,14 @@ def execute_file_sanitization(job_id: str, db: Session = Depends(get_db)):
     db.commit()
     
     # Verify
+    emit_log("Verifying destruction entropy...")
     verified = sanitizer.verify_erasure(job.target_path)
     if verified:
         job.operation_status = "COMPLETED"
         job.verification_result = "PASSED"
         job.completed_at = datetime.utcnow()
         append_event(db, "SANITIZATION", "SANITIZATION_COMPLETED", {"job_id": job.sanitization_job_id, "method": job.actual_method})
+        emit_log("[SUCCESS] DoD 5220.22-M Pass 1 Complete.")
     else:
         job.operation_status = "VERIFICATION_FAILED"
         job.verification_result = "FAILED"

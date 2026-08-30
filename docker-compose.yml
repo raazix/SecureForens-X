@@ -36,10 +36,12 @@ services:
       # Ensure the app connects to the DB service inside the compose network
       DATABASE_URL: "postgresql+psycopg://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}"
       REDIS_URL: "redis://redis:6379/0"
+      PROJECT_ROOT: "/app"
     ports:
       - "8000:8000"
     volumes:
       - ./backend:/app
+      - ./demo:/app/demo
 
 volumes:
   secureforens_db_data:

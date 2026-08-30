@@ -1,18 +1,26 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useTerminalStream } from '../../hooks/useTerminalStream';
 import { Terminal } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export default function LiveTerminal({ stance }) {
   const logs = useTerminalStream(stance);
+  const [autoScroll, setAutoScroll] = useState(true);
   const bottomRef = useRef(null);
+  const containerRef = useRef(null);
 
-  // Auto-scroll to bottom
+  const handleScroll = (e) => {
+    const { scrollHeight, scrollTop, clientHeight } = e.target;
+    const isNearBottom = scrollHeight - scrollTop - clientHeight < 50;
+    setAutoScroll(isNearBottom);
+  };
+
   useEffect(() => {
-    if (bottomRef.current) {
-      bottomRef.current.scrollIntoView({ behavior: 'smooth' });
+    if (autoScroll && bottomRef.current) {
+      // Use 'auto' instead of 'smooth' to prevent race conditions during rapid log streams
+      bottomRef.current.scrollIntoView({ behavior: 'auto' });
     }
-  }, [logs]);
+  }, [logs, autoScroll]);
 
   const isRecovery = stance === 'recovery';
 
@@ -33,7 +41,11 @@ export default function LiveTerminal({ stance }) {
       </div>
 
       {/* Terminal Output */}
-      <div className="flex-1 p-4 font-mono text-xs overflow-y-auto custom-scrollbar bg-obsidian-900/40">
+      <div 
+        ref={containerRef} 
+        onScroll={handleScroll}
+        className="flex-1 p-4 font-mono text-xs overflow-y-auto custom-scrollbar bg-obsidian-900/40"
+      >
         <AnimatePresence>
           {logs.map((log, i) => (
             <motion.div

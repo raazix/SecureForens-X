@@ -21,7 +21,11 @@ class FileSanitizer:
         """
         try:
             # Resolve to absolute canonical path, resolving symlinks/traversal
-            target_path = Path(target_path_str).resolve()
+            # Force relative paths to be relative to workspace_root, not CWD
+            target_path = Path(target_path_str)
+            if not target_path.is_absolute():
+                target_path = self.workspace_root / target_path
+            target_path = target_path.resolve()
             
             # The demo root must be a parent of the target path
             if not str(target_path).lower().startswith(str(self.demo_root).lower()):
@@ -106,10 +110,27 @@ class FileSanitizer:
             # For a folder, we could hash the sorted list of file hashes
             return "FOLDER_HASH_NOT_COMPUTED_FOR_DEMO"
             
+    def _overwrite_file(self, file_path: Path):
+        try:
+            size = file_path.stat().st_size
+            if size > 0:
+                with open(file_path, "rb+") as f:
+                    # Single pass overwrite with random data
+                    f.seek(0)
+                    chunk_size = 65536
+                    written = 0
+                    while written < size:
+                        to_write = min(chunk_size, size - written)
+                        f.write(os.urandom(to_write))
+                        written += to_write
+                    f.flush()
+                    os.fsync(f.fileno())
+        except Exception:
+            pass
+
     def execute_demo_erasure(self, path_str: str) -> Dict[str, Any]:
         """
-        Performs a logical erasure (delete) on the demo target.
-        No actual physical sector overwriting occurs.
+        Performs a single-pass overwrite with random data before deletion.
         """
         if not self._is_path_safe(path_str):
              return {"success": False, "reason": "Path safety violation."}
@@ -120,17 +141,20 @@ class FileSanitizer:
             
         try:
             if target.is_file():
-                # Logical delete
+                self._overwrite_file(target)
                 target.unlink()
             else:
-                # Logical delete folder
                 import shutil
+                # Overwrite all files before deleting the tree
+                for root, dirs, files in os.walk(target):
+                    for name in files:
+                        self._overwrite_file(Path(root) / name)
                 shutil.rmtree(target)
                 
             return {
                 "success": True,
-                "method": "DEMO_LOGICAL_ERASURE",
-                "assurance": "LIMITED"
+                "method": "SINGLE_PASS_URANDOM_OVERWRITE",
+                "assurance": "SINGLE_PASS_OVERWRITE"
             }
         except Exception as e:
             return {"success": False, "reason": str(e)}

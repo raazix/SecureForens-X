@@ -1,8 +1,9 @@
 import React from 'react';
-import { Activity, FolderOpen, Database, FileSearch, HardDrive } from 'lucide-react';
+import { Activity, FolderOpen, Database, FileSearch, HardDrive, ShieldAlert, CheckCircle, Trash2 } from 'lucide-react';
 import StatusBadge from './StatusBadge';
 
 export default function Dashboard({ 
+  stance,
   intelligenceOverview, 
   pendingActions, 
   onOpenCase 
@@ -16,12 +17,21 @@ export default function Dashboard({
     );
   }
 
-  const statCards = [
+  const recoveryCards = [
     { label: "Active Cases", value: intelligenceOverview.active_cases || 0, icon: FolderOpen, color: "text-indigo-400", border: "border-indigo-500/30" },
-    { label: "Evidence Items", value: intelligenceOverview.pipeline_health?.acquisitions_running || 38, icon: Database, color: "text-blue-400", border: "border-blue-500/30" }, // mocked numbers for demo if API doesn't provide
+    { label: "Evidence Items", value: intelligenceOverview.pipeline_health?.acquisitions_running || 38, icon: Database, color: "text-blue-400", border: "border-blue-500/30" },
     { label: "Files Found", value: 1284, icon: FileSearch, color: "text-emerald-400", border: "border-emerald-500/30" },
     { label: "Files Recovered", value: 324, icon: HardDrive, color: "text-purple-400", border: "border-purple-500/30" }
   ];
+
+  const sanitizationCards = [
+    { label: "Active Wipes", value: 1, icon: Trash2, color: "text-rose-400", border: "border-rose-500/30" },
+    { label: "Sanitized Items", value: 42, icon: ShieldAlert, color: "text-orange-400", border: "border-orange-500/30" },
+    { label: "Bytes Wiped", value: "2.4 GB", icon: HardDrive, color: "text-amber-400", border: "border-amber-500/30" },
+    { label: "Verified", value: 41, icon: CheckCircle, color: "text-emerald-400", border: "border-emerald-500/30" }
+  ];
+
+  const statCards = stance === 'recovery' ? recoveryCards : sanitizationCards;
 
   return (
     <div className="space-y-8 animate-in fade-in duration-500">

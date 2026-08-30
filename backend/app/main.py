@@ -8,6 +8,46 @@ import uuid
 
 from app.database import Base, engine, get_db
 from app.models import Device, ForensicCase, Evidence, ScanJob, RecoveredFile, SanitizationJob, VerificationResult, AuditLog, Certificate
+
+import queue
+import asyncio
+from fastapi import WebSocket, WebSocketDisconnect
+
+log_queue = queue.Queue()
+
+def emit_log(message: str):
+    log_queue.put(message)
+
+class LogBroadcaster:
+    def __init__(self):
+        self.active_connections = []
+
+    async def connect(self, websocket: WebSocket):
+        await websocket.accept()
+        self.active_connections.append(websocket)
+
+    def disconnect(self, websocket: WebSocket):
+        if websocket in self.active_connections:
+            self.active_connections.remove(websocket)
+
+    async def _broadcast(self, message: str):
+        for connection in list(self.active_connections):
+            try:
+                await connection.send_text(message)
+            except Exception:
+                self.disconnect(connection)
+
+log_broadcaster = LogBroadcaster()
+
+async def log_worker():
+    while True:
+        try:
+            while not log_queue.empty():
+                msg = log_queue.get_nowait()
+                await log_broadcaster._broadcast(msg)
+            await asyncio.sleep(0.1)
+        except Exception:
+            await asyncio.sleep(1)
 from app.api.routes import (
     auth,
     cases,
@@ -42,6 +82,19 @@ api_router = APIRouter()
 
 # Register central exception handlers
 register_exception_handlers(app)
+
+@app.on_event("startup")
+async def startup_event():
+    asyncio.create_task(log_worker())
+
+@app.websocket("/api/ws/logs")
+async def websocket_logs(websocket: WebSocket):
+    await log_broadcaster.connect(websocket)
+    try:
+        while True:
+            await websocket.receive_text()
+    except WebSocketDisconnect:
+        log_broadcaster.disconnect(websocket)
 
 # Setup CORS with explicit origins
 app.add_middleware(

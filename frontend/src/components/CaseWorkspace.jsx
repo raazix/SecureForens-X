@@ -4,6 +4,7 @@ import WorkflowStepper from './WorkflowStepper';
 import StatusBadge from './StatusBadge';
 
 export default function CaseWorkspace({ 
+  stance,
   selectedCase, 
   onClose,
   children
@@ -92,32 +93,47 @@ export default function CaseWorkspace({
           </div>
         </div>
 
-        <div className="relative z-10 grid grid-cols-2 md:grid-cols-6 gap-4 mt-6 bg-slate-900/30 p-4 rounded-lg border border-slate-800/50">
-          <div>
-            <div className="text-[10px] font-bold text-slate-500 uppercase">Evidence</div>
-            <div className="text-xl font-bold text-white mt-1">{selectedCase.evidence_count || 3}</div>
+        {stance === 'recovery' && (
+          <div className="relative z-10 grid grid-cols-2 md:grid-cols-6 gap-4 mt-6 bg-slate-900/30 p-4 rounded-lg border border-slate-800/50">
+            <div>
+              <div className="text-[10px] font-bold text-slate-500 uppercase">Evidence</div>
+              <div className="text-xl font-bold text-white mt-1">{selectedCase.evidence_count || 3}</div>
+            </div>
+            <div>
+              <div className="text-[10px] font-bold text-slate-500 uppercase">Files Found</div>
+              <div className="text-xl font-bold text-blue-400 mt-1">1,284</div>
+            </div>
+            <div>
+              <div className="text-[10px] font-bold text-slate-500 uppercase">Deleted Files</div>
+              <div className="text-xl font-bold text-amber-400 mt-1">421</div>
+            </div>
+            <div>
+              <div className="text-[10px] font-bold text-slate-500 uppercase">Recoverable</div>
+              <div className="text-xl font-bold text-emerald-400 mt-1">324</div>
+            </div>
+            <div>
+              <div className="text-[10px] font-bold text-slate-500 uppercase">Corrupted</div>
+              <div className="text-xl font-bold text-orange-400 mt-1">52</div>
+            </div>
+            <div>
+              <div className="text-[10px] font-bold text-slate-500 uppercase">Unrecoverable</div>
+              <div className="text-xl font-bold text-rose-400 mt-1">45</div>
+            </div>
           </div>
-          <div>
-            <div className="text-[10px] font-bold text-slate-500 uppercase">Files Found</div>
-            <div className="text-xl font-bold text-blue-400 mt-1">1,284</div>
+        )}
+
+        {stance === 'sanitization' && (
+          <div className="relative z-10 mt-6 bg-rose-900/10 p-4 rounded-lg border border-rose-800/30 flex items-center justify-between">
+            <div>
+              <div className="text-[10px] font-bold text-slate-500 uppercase">Active Sanitization Task</div>
+              <div className="text-sm font-mono text-rose-400 mt-1">Awaiting target selection below</div>
+            </div>
+            <div className="text-right">
+              <div className="text-[10px] font-bold text-slate-500 uppercase">Safety Gate</div>
+              <div className="text-sm font-bold text-slate-400 mt-1">PENDING</div>
+            </div>
           </div>
-          <div>
-            <div className="text-[10px] font-bold text-slate-500 uppercase">Deleted Files</div>
-            <div className="text-xl font-bold text-amber-400 mt-1">421</div>
-          </div>
-          <div>
-            <div className="text-[10px] font-bold text-slate-500 uppercase">Recoverable</div>
-            <div className="text-xl font-bold text-emerald-400 mt-1">324</div>
-          </div>
-          <div>
-            <div className="text-[10px] font-bold text-slate-500 uppercase">Corrupted</div>
-            <div className="text-xl font-bold text-orange-400 mt-1">52</div>
-          </div>
-          <div>
-            <div className="text-[10px] font-bold text-slate-500 uppercase">Unrecoverable</div>
-            <div className="text-xl font-bold text-rose-400 mt-1">45</div>
-          </div>
-        </div>
+        )}
       </div>
 
       {/* Renders the active sub-tab view (Evidence, Analysis, etc.) */}

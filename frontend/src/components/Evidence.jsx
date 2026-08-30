@@ -7,28 +7,78 @@ export default function Evidence({
   evidenceList,
   caseId,
   onAcquire,
-  onAnalyze
+  onAnalyze,
+  onAddEvidence
 }) {
   const caseEvidence = evidenceList.filter(e => e.case_id === caseId);
 
   if (caseEvidence.length === 0) {
     return (
-      <EmptyState
-        icon={Database}
-        title="No Evidence"
-        message="No evidence has been added to this case yet."
-        actionLabel="ADD EVIDENCE"
-        onAction={() => { }}
-      />
+      <div className="space-y-6">
+        {onAddEvidence && (
+          <div className="bg-slate-800 p-6 rounded-xl border border-slate-700 shadow-lg mb-6 flex flex-col md:flex-row gap-4 items-end">
+            <div className="flex-1 w-full">
+              <label className="block text-slate-400 text-sm font-bold mb-2">Add Local Evidence Image</label>
+              <input 
+                type="text" 
+                placeholder="e.g. demo/evidence/synthetic_forensic_sample.bin"
+                className="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-indigo-500"
+                id="local-evidence-path-empty"
+              />
+            </div>
+            <button 
+              onClick={() => {
+                const path = document.getElementById('local-evidence-path-empty').value;
+                if (path) onAddEvidence(path);
+              }}
+              className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-2 px-6 rounded-lg transition-colors h-[42px] whitespace-nowrap"
+            >
+              Add Evidence
+            </button>
+          </div>
+        )}
+        <EmptyState
+          icon={Database}
+          title="No Evidence"
+          message="No evidence has been added to this case yet."
+          actionLabel="ADD EVIDENCE"
+          onAction={() => { }}
+        />
+      </div>
     );
   }
 
   return (
     <div className="space-y-6 animate-in fade-in duration-500">
-      <h3 className="text-xl font-bold text-white flex items-center">
-        <Database className="w-5 h-5 mr-2 text-indigo-400" />
-        Case Evidence
-      </h3>
+      <div className="flex justify-between items-center border-b border-slate-800 pb-4">
+        <h3 className="text-xl font-bold text-white flex items-center">
+          <Database className="w-5 h-5 mr-2 text-indigo-400" />
+          Case Evidence
+        </h3>
+      </div>
+
+      {onAddEvidence && (
+        <div className="bg-slate-800 p-6 rounded-xl border border-slate-700 shadow-lg mb-6 flex flex-col md:flex-row gap-4 items-end">
+          <div className="flex-1 w-full">
+            <label className="block text-slate-400 text-sm font-bold mb-2">Add Local Evidence Image</label>
+            <input 
+              type="text" 
+              placeholder="e.g. demo/evidence/synthetic_forensic_sample.bin"
+              className="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-indigo-500"
+              id="local-evidence-path"
+            />
+          </div>
+          <button 
+            onClick={() => {
+              const path = document.getElementById('local-evidence-path').value;
+              if (path) onAddEvidence(path);
+            }}
+            className="bg-indigo-600 hover:bg-indigo-500 text-white font-bold py-2 px-6 rounded-lg transition-colors h-[42px] whitespace-nowrap"
+          >
+            Add Evidence
+          </button>
+        </div>
+      )}
 
       <div className="space-y-4">
         {caseEvidence.map(evidence => {

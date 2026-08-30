@@ -16,6 +16,7 @@ import Devices from './components/Devices';
 import SystemHealth from './components/SystemHealth';
 import Reports from './components/Reports';
 import FileDetails from './components/FileDetails';
+import Sanitization from './components/Sanitization';
 function App() {
   const [activeTab, setActiveTab] = useState('dashboard');
   const [intelligenceOverview, setIntelligenceOverview] = useState(null);
@@ -226,12 +227,14 @@ function App() {
 
   // ---------------- Evidence & Scanning Actions ----------------
 
-  const handleRegisterEvidence = async () => {
+  const handleRegisterEvidence = async (customCaseId, customPath) => {
+    const cid = customCaseId || evidenceCaseId;
+    const path = customPath || evidenceSourcePath;
     try {
       const res = await fetch('http://localhost:8000/api/evidence', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ case_id: evidenceCaseId, source_path: evidenceSourcePath })
+        body: JSON.stringify({ case_id: cid, source_path: path })
       });
       const data = await res.json();
       if (!res.ok) {
@@ -240,7 +243,6 @@ function App() {
       }
       setEvidenceSourcePath('');
       fetchEvidence();
-      fetchMetrics();
     } catch (err) {
       console.error(err);
     }
@@ -608,6 +610,7 @@ function App() {
         <main className="flex-1 overflow-y-auto p-8 relative">
           {activeTab === 'dashboard' && (
             <Dashboard 
+              stance={stance}
               intelligenceOverview={intelligenceOverview} 
               pendingActions={pendingActions}
               onOpenCase={(caseData) => {
@@ -619,33 +622,49 @@ function App() {
 
           {activeTab === 'cases' && (
             selectedCase ? (
-              <CaseWorkspace selectedCase={selectedCase} onClose={() => setSelectedCase(null)}>
-                <Evidence 
-                  evidenceList={evidenceList} 
-                  caseId={selectedCase.id} 
-                  onAcquire={handleAcquireImage}
-                  onAnalyze={handleRunScan}
-                />
-                
-                {/* Since we don't have a direct acquisition status state in App.jsx other than scanJobStatus, 
-                    we'll just show the acquisition component if evidence is acquiring. We don't have jobStatus for acquisition exported to App.jsx easily. */}
-                
-                {(scanJobStatus || scanCandidates.length > 0) && (
-                  <div className="mt-8">
-                    <Analysis 
-                      scanJobStatus={scanJobStatus} 
-                      candidates={scanCandidates}
-                      onViewFile={(c) => setSelectedCandidate(c)}
-                      onRecoverFile={(c) => handleReconstruct(c.id)}
+              <CaseWorkspace stance={stance} selectedCase={selectedCase} onClose={() => setSelectedCase(null)}>
+                {stance === 'recovery' && (
+                  <>
+                    <Evidence 
+                      evidenceList={evidenceList} 
+                      caseId={selectedCase.id} 
+                      onAcquire={handleAcquireImage}
+                      onAnalyze={handleRunScan}
+                      onAddEvidence={(path) => handleRegisterEvidence(selectedCase.id, path)}
                     />
-                  </div>
+                    
+                    {(scanJobStatus || scanCandidates.length > 0) && (
+                      <div className="mt-8">
+                        <Analysis 
+                          scanJobStatus={scanJobStatus} 
+                          candidates={scanCandidates}
+                          onViewFile={(c) => setSelectedCandidate(c)}
+                          onRecoverFile={(c) => handleReconstruct(c.id)}
+                        />
+                      </div>
+                    )}
+                    
+                    {(reconstructionStatus || (scanCandidates && scanCandidates.filter(c => c.confidence_score >= 0.5).length > 0)) && (
+                      <div className="mt-8">
+                        <Recovery 
+                          candidates={scanCandidates} 
+                          reconstructionStatus={reconstructionStatus} 
+                        />
+                      </div>
+                    )}
+                  </>
                 )}
-                
-                {(reconstructionStatus || (scanCandidates && scanCandidates.filter(c => c.confidence_score >= 0.5).length > 0)) && (
+
+                {stance === 'sanitization' && (
                   <div className="mt-8">
-                    <Recovery 
-                      candidates={scanCandidates} 
-                      reconstructionStatus={reconstructionStatus} 
+                    <Sanitization 
+                      targetPath={targetPath} 
+                      setTargetPath={setTargetPath}
+                      targetAnalysis={targetAnalysis}
+                      fileJobStatus={fileJobStatus}
+                      onAnalyze={handleAnalyzeTarget}
+                      onCreateJob={handleCreateFileJob}
+                      onExecuteJob={handleExecuteFileJob}
                     />
                   </div>
                 )}
@@ -666,6 +685,7 @@ function App() {
                 caseId={selectedCase?.id || ''} 
                 onAcquire={handleAcquireImage}
                 onAnalyze={handleRunScan}
+                onAddEvidence={selectedCase ? ((path) => handleRegisterEvidence(selectedCase.id, path)) : undefined}
               />
             </div>
           )}
@@ -677,6 +697,18 @@ function App() {
                 setEvidenceSourcePath(`/dev/nvme0n1`); 
                 handleRegisterEvidence();
               }} 
+            />
+          )}
+
+          {activeTab === 'sanitization' && (
+            <Sanitization 
+              targetPath={targetPath} 
+              setTargetPath={setTargetPath}
+              targetAnalysis={targetAnalysis}
+              fileJobStatus={fileJobStatus}
+              onAnalyze={handleAnalyzeTarget}
+              onCreateJob={handleCreateFileJob}
+              onExecuteJob={handleExecuteFileJob}
             />
           )}
 

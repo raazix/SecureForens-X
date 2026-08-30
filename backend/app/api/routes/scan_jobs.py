@@ -114,6 +114,10 @@ def execute_scan_job(
         db.commit()
         
         # Dispatch to celery
+        from app.main import emit_log
+        emit_log(f"Queuing scan job {scan_job_id} for analysis...")
+        emit_log(f"Target Evidence ID: {job.evidence_id}")
+        
         task = execute_scan.delay(scan_job_id)
         job.celery_task_id = task.id
         db.commit()

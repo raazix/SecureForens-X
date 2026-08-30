@@ -1,5 +1,5 @@
 import React from 'react';
-import { Activity, FolderOpen, HardDrive, FileSearch, Database, Link, Award, Shield, FileText } from 'lucide-react';
+import { Activity, FolderOpen, HardDrive, FileSearch, Database, Link, Award, Shield, FileText, ShieldAlert } from 'lucide-react';
 
 export default function Navigation({ activeTab, setActiveTab }) {
   const mainNav = [
@@ -18,6 +18,7 @@ export default function Navigation({ activeTab, setActiveTab }) {
 
   const systemNav = [
     { id: 'devices', icon: HardDrive, label: 'Devices' },
+    { id: 'sanitization', icon: ShieldAlert, label: 'Sanitization' },
     { id: 'health', icon: Activity, label: 'System Health' },
   ];
 
