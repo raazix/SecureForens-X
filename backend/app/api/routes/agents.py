@@ -5,6 +5,9 @@ from app.database import get_db
 from app import models, schemas
 from app.core.auth import get_current_user_with_org
 from audit.chain import append_event
+from app.core.auth import require_role
+from worker.tasks import acquire_evidence_task
+from app.schemas import AcquisitionStartRequest, AcquisitionJobResponse
 
 router = APIRouter()
 
@@ -65,6 +68,12 @@ def get_agent_devices(agent_id: str, db: Session = Depends(get_db), current_user
         if agent.platform == "synthetic":
             from agents.synthetic import SyntheticAgent
             device_agent = SyntheticAgent(agent_id=agent.id)
+        elif agent.platform == "Linux":
+            from agents.linux import LinuxDeviceAgent
+            device_agent = LinuxDeviceAgent(agent_id=agent.id)
+        elif agent.platform == "macOS":
+            from agents.macos import MacOSDeviceAgent
+            device_agent = MacOSDeviceAgent(agent_id=agent.id)
         else:
             from agents.windows import WindowsDeviceAgent
             device_agent = WindowsDeviceAgent(agent_id=agent.id)
@@ -75,6 +84,81 @@ def get_agent_devices(agent_id: str, db: Session = Depends(get_db), current_user
         return devices
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Failed to communicate with agent: {str(e)}")
+
+
+@router.post("/{agent_id}/devices/{device_id}/acquire", response_model=AcquisitionJobResponse, status_code=202)
+def acquire_device(
+    agent_id: str,
+    device_id: str,
+    req: AcquisitionStartRequest,
+    current_user = Depends(require_role(["ADMIN", "INVESTIGATOR"])),
+    db: Session = Depends(get_db)
+):
+    # Ensure evidence exists
+    evidence = db.query(models.Evidence).filter(models.Evidence.id == req.evidence_id).first()
+    if not evidence:
+        raise HTTPException(status_code=404, detail="Evidence not found")
+
+    from app.core.auth import verify_case_access
+    verify_case_access(evidence.case_id, current_user, db)
+
+    agent = db.query(models.Agent).filter(models.Agent.id == agent_id, models.Agent.organization_id == current_user.organization_id).first()
+    if not agent:
+        raise HTTPException(status_code=404, detail="Agent not found")
+
+    # Simple role check already enforced by require_role
+
+    # Instantiate device agent and verify device exists
+    try:
+        if agent.platform == "synthetic":
+            from agents.synthetic import SyntheticAgent
+            device_agent = SyntheticAgent(agent_id=agent.id)
+        elif agent.platform == "Linux":
+            from agents.linux import LinuxDeviceAgent
+            device_agent = LinuxDeviceAgent(agent_id=agent.id)
+        elif agent.platform == "macOS":
+            from agents.macos import MacOSDeviceAgent
+            device_agent = MacOSDeviceAgent(agent_id=agent.id)
+        else:
+            from agents.windows import WindowsDeviceAgent
+            device_agent = WindowsDeviceAgent(agent_id=agent.id)
+
+        devices = device_agent.list_devices()
+        found = any(d.get("device_id") == device_id for d in devices)
+        if not found:
+            raise HTTPException(status_code=404, detail="Device not found on agent")
+    except HTTPException:
+        raise
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Failed to query agent devices: {e}")
+
+    # Idempotency checks (reuse logic from acquisition.start_acquisition)
+    existing_img = db.query(models.EvidenceImage).filter(models.EvidenceImage.evidence_id == evidence.id).first()
+    if existing_img:
+        raise HTTPException(status_code=400, detail="Evidence already acquired")
+
+    existing_job = db.query(models.AcquisitionJob).filter(
+        models.AcquisitionJob.evidence_id == evidence.id,
+        models.AcquisitionJob.status.in_(["QUEUED", "RUNNING"])
+    ).first()
+    if existing_job:
+        return existing_job
+
+    operation_id = f"OP-ACQ-{uuid.uuid4().hex[:8]}"
+    job = models.AcquisitionJob(
+        evidence_id=evidence.id,
+        status="QUEUED",
+        operation_id=operation_id,
+        agent_id=agent_id,
+        device_id=device_id
+    )
+    db.add(job)
+    db.commit()
+    db.refresh(job)
+
+    acquire_evidence_task.delay(job.id)
+    append_event(db, "EVIDENCE_ACQUISITION", "ACQUISITION_JOB_CREATED", {"operation_id": job.operation_id}, case_id=evidence.case_id, device_id=device_id)
+    return job
 
 # Phase 26: Machine-to-Machine Authentication Endpoints
 

@@ -4,6 +4,113 @@ import uuid
 from typing import Dict, Any, List
 from .base import DeviceAgent
 
+_SYNTHETIC_DEVICES = [
+    {
+        "device_id": "SYNTH-USB-01",
+        "display_name": "SyntheticUSB Forensic Drive (32 GB)",
+        "device_type": "USB",
+        "bus_type": "USB",
+        "model": "SyntheticUSB v1",
+        "vendor": "SecureForens-X Testing",
+        "serial_safe": "SYN-***-USB1",
+        "serial_redacted": "SYN-***-USB1",
+        "size": 32 * 1024 ** 3,
+        "capacity_bytes": 32 * 1024 ** 3,
+        "capacity_gb": 32,
+        "sector_size": 512,
+        "logical_sector_size": 512,
+        "filesystem": "FAT32",
+        "filesystems": ["FAT32"],
+        "drive_letters": ["E:"],
+        "removable": True,
+        "read_only": True,
+        "is_system_disk": False,
+        "is_boot_disk": False,
+        "platform": "synthetic",
+        "agent_version": "1.0.0",
+        "status": "ONLINE",
+        "safety_risk": "LOW",
+    },
+    {
+        "device_id": "SYNTH-HDD-01",
+        "display_name": "SyntheticHDD Evidence Drive (500 GB)",
+        "device_type": "HDD",
+        "bus_type": "SATA",
+        "model": "SyntheticHDD v1",
+        "vendor": "SecureForens-X Testing",
+        "serial_safe": "SYN-***-HDD1",
+        "serial_redacted": "SYN-***-HDD1",
+        "size": 500 * 1024 ** 3,
+        "capacity_bytes": 500 * 1024 ** 3,
+        "capacity_gb": 500,
+        "sector_size": 512,
+        "logical_sector_size": 512,
+        "filesystem": "NTFS",
+        "filesystems": ["NTFS"],
+        "drive_letters": ["F:"],
+        "removable": False,
+        "read_only": True,
+        "is_system_disk": False,
+        "is_boot_disk": False,
+        "platform": "synthetic",
+        "agent_version": "1.0.0",
+        "status": "ONLINE",
+        "safety_risk": "MEDIUM",
+    },
+    {
+        "device_id": "SYNTH-SSD-01",
+        "display_name": "SyntheticSSD Forensic Drive (256 GB)",
+        "device_type": "SSD",
+        "bus_type": "NVMe",
+        "model": "SyntheticSSD NVMe v1",
+        "vendor": "SecureForens-X Testing",
+        "serial_safe": "SYN-***-SSD1",
+        "serial_redacted": "SYN-***-SSD1",
+        "size": 256 * 1024 ** 3,
+        "capacity_bytes": 256 * 1024 ** 3,
+        "capacity_gb": 256,
+        "sector_size": 512,
+        "logical_sector_size": 512,
+        "filesystem": "NTFS",
+        "filesystems": ["NTFS"],
+        "drive_letters": [],
+        "removable": False,
+        "read_only": True,
+        "is_system_disk": False,
+        "is_boot_disk": False,
+        "platform": "synthetic",
+        "agent_version": "1.0.0",
+        "status": "ONLINE",
+        "safety_risk": "MEDIUM",
+    },
+    {
+        "device_id": "SYNTH-SD-01",
+        "display_name": "SyntheticSD Card (16 GB)",
+        "device_type": "SD_CARD",
+        "bus_type": "SD",
+        "model": "SyntheticSDCard v1",
+        "vendor": "SecureForens-X Testing",
+        "serial_safe": "SYN-***-SD01",
+        "serial_redacted": "SYN-***-SD01",
+        "size": 16 * 1024 ** 3,
+        "capacity_bytes": 16 * 1024 ** 3,
+        "capacity_gb": 16,
+        "sector_size": 512,
+        "logical_sector_size": 512,
+        "filesystem": "FAT32",
+        "filesystems": ["FAT32"],
+        "drive_letters": ["G:"],
+        "removable": True,
+        "read_only": True,
+        "is_system_disk": False,
+        "is_boot_disk": False,
+        "platform": "synthetic",
+        "agent_version": "1.0.0",
+        "status": "ONLINE",
+        "safety_risk": "LOW",
+    },
+]
+
 class SyntheticAgent(DeviceAgent):
     """
     A synthetic device agent used for testing and deterministic E2E pipelines.
@@ -12,8 +119,14 @@ class SyntheticAgent(DeviceAgent):
 
     def __init__(self, agent_id: str = "SYNTHETIC-AGENT-01"):
         self.agent_id = agent_id
-        # We simulate a 10MB deterministic raw image
-        self._synthetic_data = b"MOCK_FORENSIC_DATA" * 1024 * 1024 # Approx 18MB
+        self._device_data = {
+            "SYNTH-USB-01": b"MOCK_USB_DATA____" * 65536,
+            "SYNTH-HDD-01": b"MOCK_HDD_DATA____" * 65536,
+            "SYNTH-SSD-01": b"MOCK_SSD_DATA____" * 65536,
+            "SYNTH-SD-01":  b"MOCK_SD__DATA____" * 65536,
+            "SYNTH-DEV-01": b"MOCK_FORENSIC_DATA" * 1024 * 1024 # Approx 18MB
+        }
+        self._synthetic_data = self._device_data["SYNTH-DEV-01"]
         self._synthetic_size = len(self._synthetic_data)
         self._streams = {}
 
@@ -34,23 +147,40 @@ class SyntheticAgent(DeviceAgent):
         }
 
     def list_devices(self) -> List[Dict[str, Any]]:
-        return [{
+        caps = self.get_capabilities()
+        devices = []
+        devices.append({
             "device_id": "SYNTH-DEV-01",
             "display_name": "Synthetic Evidence Volume",
-            "device_type": "Virtual",
+            "device_type": "VIRTUAL",
             "bus_type": "Memory",
             "size": self._synthetic_size,
+            "capacity_bytes": self._synthetic_size,
+            "capacity_gb": self._synthetic_size // (1024 ** 3),
             "sector_size": 512,
             "logical_sector_size": 512,
-            "serial_redacted": "SYNTH-001",
+            "serial_safe": "SYN-***-001",
+            "serial_redacted": "SYN-001",
             "model": "MockStorage V1",
             "vendor": "SecureForens-X Testing",
+            "filesystem": "RAW",
+            "filesystems": ["RAW"],
+            "drive_letters": [],
+            "removable": True,
+            "read_only": True,
+            "is_system_disk": False,
+            "is_boot_disk": False,
             "platform": "synthetic",
             "agent_version": "1.0.0",
-            "read_only": True,
-            "capabilities": self.get_capabilities(),
-            "status": "ONLINE"
-        }]
+            "capabilities": caps,
+            "status": "ONLINE",
+            "safety_risk": "LOW"
+        })
+        for item in _SYNTHETIC_DEVICES:
+            d = dict(item)
+            d["capabilities"] = caps
+            devices.append(d)
+        return devices
 
     def get_device_metadata(self, device_id: str) -> Dict[str, Any]:
         devices = self.list_devices()
@@ -60,11 +190,10 @@ class SyntheticAgent(DeviceAgent):
         raise ValueError("Device not found on synthetic agent")
 
     def open_read_only(self, device_id: str) -> Any:
-        if device_id != "SYNTH-DEV-01":
-            raise ValueError("Device not found")
-        # Return a deterministic memory stream
+        if device_id not in self._device_data:
+            raise ValueError(f"Device {device_id} not found on synthetic agent")
         stream_id = str(uuid.uuid4())
-        stream = io.BytesIO(self._synthetic_data)
+        stream = io.BytesIO(self._device_data[device_id])
         self._streams[stream_id] = stream
         return stream
 

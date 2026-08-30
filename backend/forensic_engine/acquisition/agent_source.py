@@ -3,6 +3,11 @@ from typing import Iterator, Tuple, Optional
 from .source import EvidenceSource
 from agents.base import DeviceAgent
 
+
+class AcquisitionInterruptedError(IOError):
+    """Raised when an acquisition stream is interrupted or disconnects unexpectedly."""
+    pass
+
 class AgentEvidenceSource(EvidenceSource):
     """
     EvidenceSource implementation that acquires data from a DeviceAgent.
@@ -34,10 +39,17 @@ class AgentEvidenceSource(EvidenceSource):
             return b""
             
         read_length = min(length, total_size - offset)
-        
-        # Seek and read
-        self._fd.seek(offset)
-        return self._fd.read(read_length)
+        try:
+            # Seek and read
+            self._fd.seek(offset)
+            data = self._fd.read(read_length)
+        except Exception as e:
+            raise AcquisitionInterruptedError(f"Read failed: {e}")
+
+        if not data and read_length > 0:
+            raise AcquisitionInterruptedError("Unexpected EOF or disconnect during read")
+
+        return data
 
     def stream(self, chunk_size: int = 65536, offset: int = 0) -> Iterator[bytes]:
         if self._fd is None:
@@ -51,11 +63,15 @@ class AgentEvidenceSource(EvidenceSource):
         while bytes_read < bytes_to_read:
             remaining = bytes_to_read - bytes_read
             current_chunk_size = min(chunk_size, remaining)
-            
-            chunk = self._fd.read(current_chunk_size)
+            try:
+                chunk = self._fd.read(current_chunk_size)
+            except Exception as e:
+                raise AcquisitionInterruptedError(f"Stream read error: {e}")
+
             if not chunk:
-                break
-                
+                # Premature EOF / disconnect
+                raise AcquisitionInterruptedError("Unexpected EOF or disconnect during streaming")
+
             bytes_read += len(chunk)
             yield chunk
 
@@ -73,11 +89,14 @@ class AgentEvidenceSource(EvidenceSource):
         while bytes_read < total_size:
             remaining = total_size - bytes_read
             current_chunk_size = min(65536, remaining)
-            
-            chunk = self._fd.read(current_chunk_size)
+            try:
+                chunk = self._fd.read(current_chunk_size)
+            except Exception as e:
+                raise AcquisitionInterruptedError(f"Hashing read error: {e}")
+
             if not chunk:
-                break
-                
+                raise AcquisitionInterruptedError("Unexpected EOF or disconnect during hashing")
+
             bytes_read += len(chunk)
             sha256_hash.update(chunk)
             md5_hash.update(chunk)

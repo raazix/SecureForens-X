@@ -87,21 +87,26 @@ def evaluate_compliance_controls(db: Session, case: models.ForensicCase) -> list
     ))
 
     # RETENTION_POLICY & LEGAL_HOLD
-    retention_date = getattr(case, "retention_date", None)
+    # RETENTION_POLICY & LEGAL_HOLD: derive from evidence images when present
+    images = db.query(models.EvidenceImage).join(models.Evidence).filter(models.Evidence.case_id == case.id).all()
+    retention_dates = [img.retention_until for img in images if getattr(img, "retention_until", None)]
+    retention_date = min(retention_dates) if retention_dates else None
+    legal_hold_flag = any(getattr(img, "legal_hold", False) for img in images)
+
     controls.append(ComplianceControl(
         control_id="RETENTION_POLICY",
         status="PASS" if retention_date else "WARNING",
         severity="MEDIUM",
-        description="Retention policy should be defined.",
+        description="Retention policy should be defined on acquired images.",
         evidence=[{"retention_date": retention_date.isoformat() if retention_date else None}]
     ))
-    
+
     controls.append(ComplianceControl(
         control_id="LEGAL_HOLD",
-        status="PASS",
+        status="PASS" if legal_hold_flag else "INFO",
         severity="INFO",
-        description="Legal hold tracking.",
-        evidence=[{"legal_hold": getattr(case, "legal_hold", False)}]
+        description="Legal hold tracking across acquired images.",
+        evidence=[{"legal_hold": legal_hold_flag}]
     ))
     
     # EVIDENCE_INTEGRITY
@@ -214,15 +219,33 @@ def generate_integrity_summary(db: Session, case_id: str) -> IntegritySummary:
     from app.core.chain_of_custody import verify_custody_chain
     custody = verify_custody_chain(db, case_id)
     custody_chain = "VALID" if custody.get("status") == "VALID" else ("INVALID" if custody.get("status") != "VALID" and custody.get("status") else "NOT_APPLICABLE")
-    
+    # Evidence-level checks
+    evidence_items = db.query(models.Evidence).filter(models.Evidence.case_id == case_id).all()
+    evidence_hashes_valid = all(e.sha256 for e in evidence_items) if evidence_items else False
+
+    # Acquisition/hashes for images
+    images = db.query(models.EvidenceImage).join(models.Evidence).filter(models.Evidence.case_id == case_id).all()
+    acquisition_hashes_valid = all(img.sha256_hash for img in images) if images else False
+
+    # Storage verification is considered valid if images have package keys (location) set
+    storage_verified = all(getattr(img, "image_path", None) for img in images) if images else False
+
+    # Certificate verification: any certificate linked to the case and verified
+    certs = db.query(models.Certificate).filter(models.Certificate.case_id == case_id).all()
+    certs_verified = all(c.verification_status == "VERIFIED" for c in certs) if certs else False
+
+    # Export verification: if any CaseExport completed for this case
+    exports = db.query(models.CaseExport).filter(models.CaseExport.case_id == case_id).all()
+    exports_verified = any(ex.status == "COMPLETED" for ex in exports)
+
     return IntegritySummary(
-        audit_chain="VALID", # Placeholder for full audit chain validation
+        audit_chain="VALID" if custody.get("status") == "VALID" else "INVALID",
         custody_chain=custody_chain,
-        evidence_hashes="VALID", # Assume valid if DB hashes match
-        acquisition_hashes="VALID",
-        storage_verification="VALID",
-        certificate_verification="VALID",
-        export_verification="VALID"
+        evidence_hashes="VALID" if evidence_hashes_valid else ("MISSING" if evidence_items else "NOT_APPLICABLE"),
+        acquisition_hashes="VALID" if acquisition_hashes_valid else ("MISSING" if images else "NOT_APPLICABLE"),
+        storage_verification="VALID" if storage_verified else ("UNVERIFIED" if images else "NOT_APPLICABLE"),
+        certificate_verification="VALID" if certs_verified else ("MISSING" if certs else "NOT_APPLICABLE"),
+        export_verification="VALID" if exports_verified else ("MISSING" if exports else "NOT_APPLICABLE")
     )
 
 def generate_case_compliance_report(db: Session, case_id: str) -> CaseComplianceReport:
